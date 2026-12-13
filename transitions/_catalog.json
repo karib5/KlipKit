@@ -1,0 +1,5906 @@
+[
+ {
+  "id": "fade",
+  "name": "Crossfade",
+  "cat": "Basic & Fades",
+  "kind": "xfade",
+  "arg": "fade",
+  "file": "Basic & Fades/Crossfade.mp4"
+ },
+ {
+  "id": "dissolve",
+  "name": "Pixel Dissolve",
+  "cat": "Basic & Fades",
+  "kind": "xfade",
+  "arg": "dissolve",
+  "file": "Basic & Fades/Pixel Dissolve.mp4"
+ },
+ {
+  "id": "fadeblack",
+  "name": "Dip to Black",
+  "cat": "Basic & Fades",
+  "kind": "xfade",
+  "arg": "fadeblack",
+  "file": "Basic & Fades/Dip to Black.mp4"
+ },
+ {
+  "id": "fadewhite",
+  "name": "Dip to White",
+  "cat": "Basic & Fades",
+  "kind": "xfade",
+  "arg": "fadewhite",
+  "file": "Basic & Fades/Dip to White.mp4"
+ },
+ {
+  "id": "fadegrays",
+  "name": "Fade Grays",
+  "cat": "Basic & Fades",
+  "kind": "xfade",
+  "arg": "fadegrays",
+  "file": "Basic & Fades/Fade Grays.mp4"
+ },
+ {
+  "id": "distance",
+  "name": "Color Distance",
+  "cat": "Basic & Fades",
+  "kind": "xfade",
+  "arg": "distance",
+  "file": "Basic & Fades/Color Distance.mp4"
+ },
+ {
+  "id": "wipeleft",
+  "name": "Wipe Left",
+  "cat": "Wipes",
+  "kind": "xfade",
+  "arg": "wipeleft",
+  "file": "Wipes/Wipe Left.mp4"
+ },
+ {
+  "id": "wiperight",
+  "name": "Wipe Right",
+  "cat": "Wipes",
+  "kind": "xfade",
+  "arg": "wiperight",
+  "file": "Wipes/Wipe Right.mp4"
+ },
+ {
+  "id": "wipeup",
+  "name": "Wipe Up",
+  "cat": "Wipes",
+  "kind": "xfade",
+  "arg": "wipeup",
+  "file": "Wipes/Wipe Up.mp4"
+ },
+ {
+  "id": "wipedown",
+  "name": "Wipe Down",
+  "cat": "Wipes",
+  "kind": "xfade",
+  "arg": "wipedown",
+  "file": "Wipes/Wipe Down.mp4"
+ },
+ {
+  "id": "wipetl",
+  "name": "Corner Wipe Top-Left",
+  "cat": "Wipes",
+  "kind": "xfade",
+  "arg": "wipetl",
+  "file": "Wipes/Corner Wipe Top-Left.mp4"
+ },
+ {
+  "id": "wipetr",
+  "name": "Corner Wipe Top-Right",
+  "cat": "Wipes",
+  "kind": "xfade",
+  "arg": "wipetr",
+  "file": "Wipes/Corner Wipe Top-Right.mp4"
+ },
+ {
+  "id": "wipebl",
+  "name": "Corner Wipe Bottom-Left",
+  "cat": "Wipes",
+  "kind": "xfade",
+  "arg": "wipebl",
+  "file": "Wipes/Corner Wipe Bottom-Left.mp4"
+ },
+ {
+  "id": "wipebr",
+  "name": "Corner Wipe Bottom-Right",
+  "cat": "Wipes",
+  "kind": "xfade",
+  "arg": "wipebr",
+  "file": "Wipes/Corner Wipe Bottom-Right.mp4"
+ },
+ {
+  "id": "diagtl",
+  "name": "Diagonal Top-Left",
+  "cat": "Wipes",
+  "kind": "xfade",
+  "arg": "diagtl",
+  "file": "Wipes/Diagonal Top-Left.mp4"
+ },
+ {
+  "id": "diagtr",
+  "name": "Diagonal Top-Right",
+  "cat": "Wipes",
+  "kind": "xfade",
+  "arg": "diagtr",
+  "file": "Wipes/Diagonal Top-Right.mp4"
+ },
+ {
+  "id": "diagbl",
+  "name": "Diagonal Bottom-Left",
+  "cat": "Wipes",
+  "kind": "xfade",
+  "arg": "diagbl",
+  "file": "Wipes/Diagonal Bottom-Left.mp4"
+ },
+ {
+  "id": "diagbr",
+  "name": "Diagonal Bottom-Right",
+  "cat": "Wipes",
+  "kind": "xfade",
+  "arg": "diagbr",
+  "file": "Wipes/Diagonal Bottom-Right.mp4"
+ },
+ {
+  "id": "slideleft",
+  "name": "Slide Left",
+  "cat": "Slides & Push",
+  "kind": "xfade",
+  "arg": "slideleft",
+  "file": "Slides & Push/Slide Left.mp4"
+ },
+ {
+  "id": "slideright",
+  "name": "Slide Right",
+  "cat": "Slides & Push",
+  "kind": "xfade",
+  "arg": "slideright",
+  "file": "Slides & Push/Slide Right.mp4"
+ },
+ {
+  "id": "slideup",
+  "name": "Slide Up",
+  "cat": "Slides & Push",
+  "kind": "xfade",
+  "arg": "slideup",
+  "file": "Slides & Push/Slide Up.mp4"
+ },
+ {
+  "id": "slidedown",
+  "name": "Slide Down",
+  "cat": "Slides & Push",
+  "kind": "xfade",
+  "arg": "slidedown",
+  "file": "Slides & Push/Slide Down.mp4"
+ },
+ {
+  "id": "smoothleft",
+  "name": "Smooth Push Left",
+  "cat": "Slides & Push",
+  "kind": "xfade",
+  "arg": "smoothleft",
+  "file": "Slides & Push/Smooth Push Left.mp4"
+ },
+ {
+  "id": "smoothright",
+  "name": "Smooth Push Right",
+  "cat": "Slides & Push",
+  "kind": "xfade",
+  "arg": "smoothright",
+  "file": "Slides & Push/Smooth Push Right.mp4"
+ },
+ {
+  "id": "smoothup",
+  "name": "Smooth Push Up",
+  "cat": "Slides & Push",
+  "kind": "xfade",
+  "arg": "smoothup",
+  "file": "Slides & Push/Smooth Push Up.mp4"
+ },
+ {
+  "id": "smoothdown",
+  "name": "Smooth Push Down",
+  "cat": "Slides & Push",
+  "kind": "xfade",
+  "arg": "smoothdown",
+  "file": "Slides & Push/Smooth Push Down.mp4"
+ },
+ {
+  "id": "coverleft",
+  "name": "Cover Left",
+  "cat": "Slides & Push",
+  "kind": "xfade",
+  "arg": "coverleft",
+  "file": "Slides & Push/Cover Left.mp4"
+ },
+ {
+  "id": "coverright",
+  "name": "Cover Right",
+  "cat": "Slides & Push",
+  "kind": "xfade",
+  "arg": "coverright",
+  "file": "Slides & Push/Cover Right.mp4"
+ },
+ {
+  "id": "coverup",
+  "name": "Cover Up",
+  "cat": "Slides & Push",
+  "kind": "xfade",
+  "arg": "coverup",
+  "file": "Slides & Push/Cover Up.mp4"
+ },
+ {
+  "id": "coverdown",
+  "name": "Cover Down",
+  "cat": "Slides & Push",
+  "kind": "xfade",
+  "arg": "coverdown",
+  "file": "Slides & Push/Cover Down.mp4"
+ },
+ {
+  "id": "revealleft",
+  "name": "Reveal Left",
+  "cat": "Slides & Push",
+  "kind": "xfade",
+  "arg": "revealleft",
+  "file": "Slides & Push/Reveal Left.mp4"
+ },
+ {
+  "id": "revealright",
+  "name": "Reveal Right",
+  "cat": "Slides & Push",
+  "kind": "xfade",
+  "arg": "revealright",
+  "file": "Slides & Push/Reveal Right.mp4"
+ },
+ {
+  "id": "revealup",
+  "name": "Reveal Up",
+  "cat": "Slides & Push",
+  "kind": "xfade",
+  "arg": "revealup",
+  "file": "Slides & Push/Reveal Up.mp4"
+ },
+ {
+  "id": "revealdown",
+  "name": "Reveal Down",
+  "cat": "Slides & Push",
+  "kind": "xfade",
+  "arg": "revealdown",
+  "file": "Slides & Push/Reveal Down.mp4"
+ },
+ {
+  "id": "circleopen",
+  "name": "Circle Open",
+  "cat": "Circles & Radial",
+  "kind": "xfade",
+  "arg": "circleopen",
+  "file": "Circles & Radial/Circle Open.mp4"
+ },
+ {
+  "id": "circleclose",
+  "name": "Circle Close",
+  "cat": "Circles & Radial",
+  "kind": "xfade",
+  "arg": "circleclose",
+  "file": "Circles & Radial/Circle Close.mp4"
+ },
+ {
+  "id": "circlecrop",
+  "name": "Circle Crop",
+  "cat": "Circles & Radial",
+  "kind": "xfade",
+  "arg": "circlecrop",
+  "file": "Circles & Radial/Circle Crop.mp4"
+ },
+ {
+  "id": "radial",
+  "name": "Clock Radial",
+  "cat": "Circles & Radial",
+  "kind": "xfade",
+  "arg": "radial",
+  "file": "Circles & Radial/Clock Radial.mp4"
+ },
+ {
+  "id": "vertopen",
+  "name": "Vertical Doors Open",
+  "cat": "Blinds & Curtains",
+  "kind": "xfade",
+  "arg": "vertopen",
+  "file": "Blinds & Curtains/Vertical Doors Open.mp4"
+ },
+ {
+  "id": "vertclose",
+  "name": "Vertical Doors Close",
+  "cat": "Blinds & Curtains",
+  "kind": "xfade",
+  "arg": "vertclose",
+  "file": "Blinds & Curtains/Vertical Doors Close.mp4"
+ },
+ {
+  "id": "horzopen",
+  "name": "Horizontal Blinds Open",
+  "cat": "Blinds & Curtains",
+  "kind": "xfade",
+  "arg": "horzopen",
+  "file": "Blinds & Curtains/Horizontal Blinds Open.mp4"
+ },
+ {
+  "id": "horzclose",
+  "name": "Horizontal Blinds Close",
+  "cat": "Blinds & Curtains",
+  "kind": "xfade",
+  "arg": "horzclose",
+  "file": "Blinds & Curtains/Horizontal Blinds Close.mp4"
+ },
+ {
+  "id": "hlslice",
+  "name": "Horizontal Slice Left",
+  "cat": "Blinds & Curtains",
+  "kind": "xfade",
+  "arg": "hlslice",
+  "file": "Blinds & Curtains/Horizontal Slice Left.mp4"
+ },
+ {
+  "id": "hrslice",
+  "name": "Horizontal Slice Right",
+  "cat": "Blinds & Curtains",
+  "kind": "xfade",
+  "arg": "hrslice",
+  "file": "Blinds & Curtains/Horizontal Slice Right.mp4"
+ },
+ {
+  "id": "vuslice",
+  "name": "Vertical Slice Up",
+  "cat": "Blinds & Curtains",
+  "kind": "xfade",
+  "arg": "vuslice",
+  "file": "Blinds & Curtains/Vertical Slice Up.mp4"
+ },
+ {
+  "id": "vdslice",
+  "name": "Vertical Slice Down",
+  "cat": "Blinds & Curtains",
+  "kind": "xfade",
+  "arg": "vdslice",
+  "file": "Blinds & Curtains/Vertical Slice Down.mp4"
+ },
+ {
+  "id": "rectcrop",
+  "name": "Rectangle Crop",
+  "cat": "Zoom & Squeeze",
+  "kind": "xfade",
+  "arg": "rectcrop",
+  "file": "Zoom & Squeeze/Rectangle Crop.mp4"
+ },
+ {
+  "id": "squeezeh",
+  "name": "Squeeze Horizontal",
+  "cat": "Zoom & Squeeze",
+  "kind": "xfade",
+  "arg": "squeezeh",
+  "file": "Zoom & Squeeze/Squeeze Horizontal.mp4"
+ },
+ {
+  "id": "squeezev",
+  "name": "Squeeze Vertical",
+  "cat": "Zoom & Squeeze",
+  "kind": "xfade",
+  "arg": "squeezev",
+  "file": "Zoom & Squeeze/Squeeze Vertical.mp4"
+ },
+ {
+  "id": "zoomin",
+  "name": "Zoom In Cut",
+  "cat": "Zoom & Squeeze",
+  "kind": "xfade",
+  "arg": "zoomin",
+  "file": "Zoom & Squeeze/Zoom In Cut.mp4"
+ },
+ {
+  "id": "hlwind",
+  "name": "Wind Sweep Left",
+  "cat": "Waves & Ripples",
+  "kind": "xfade",
+  "arg": "hlwind",
+  "file": "Waves & Ripples/Wind Sweep Left.mp4"
+ },
+ {
+  "id": "hrwind",
+  "name": "Wind Sweep Right",
+  "cat": "Waves & Ripples",
+  "kind": "xfade",
+  "arg": "hrwind",
+  "file": "Waves & Ripples/Wind Sweep Right.mp4"
+ },
+ {
+  "id": "vuwind",
+  "name": "Wind Sweep Up",
+  "cat": "Waves & Ripples",
+  "kind": "xfade",
+  "arg": "vuwind",
+  "file": "Waves & Ripples/Wind Sweep Up.mp4"
+ },
+ {
+  "id": "vdwind",
+  "name": "Wind Sweep Down",
+  "cat": "Waves & Ripples",
+  "kind": "xfade",
+  "arg": "vdwind",
+  "file": "Waves & Ripples/Wind Sweep Down.mp4"
+ },
+ {
+  "id": "pixelize",
+  "name": "Pixelize Morph",
+  "cat": "Glitch & Digital",
+  "kind": "xfade",
+  "arg": "pixelize",
+  "file": "Glitch & Digital/Pixelize Morph.mp4"
+ },
+ {
+  "id": "hblur",
+  "name": "Horizontal Blur Fade",
+  "cat": "Glitch & Digital",
+  "kind": "xfade",
+  "arg": "hblur",
+  "file": "Glitch & Digital/Horizontal Blur Fade.mp4"
+ },
+ {
+  "id": "flash_amber",
+  "name": "Amber Light Flash",
+  "cat": "Color Flash & Burn",
+  "kind": "flash",
+  "arg": "#ffb338",
+  "file": "Color Flash & Burn/Amber Light Flash.mp4"
+ },
+ {
+  "id": "flash_cyan",
+  "name": "Neon Cyan Flash",
+  "cat": "Color Flash & Burn",
+  "kind": "flash",
+  "arg": "#22d3ee",
+  "file": "Color Flash & Burn/Neon Cyan Flash.mp4"
+ },
+ {
+  "id": "flash_crimson",
+  "name": "Crimson Strobe",
+  "cat": "Color Flash & Burn",
+  "kind": "flash",
+  "arg": "#ef4444",
+  "file": "Color Flash & Burn/Crimson Strobe.mp4"
+ },
+ {
+  "id": "flash_emerald",
+  "name": "Emerald Glow Dip",
+  "cat": "Color Flash & Burn",
+  "kind": "flash",
+  "arg": "#10b981",
+  "file": "Color Flash & Burn/Emerald Glow Dip.mp4"
+ },
+ {
+  "id": "flash_violet",
+  "name": "Electric Violet Flash",
+  "cat": "Color Flash & Burn",
+  "kind": "flash",
+  "arg": "#a855f7",
+  "file": "Color Flash & Burn/Electric Violet Flash.mp4"
+ },
+ {
+  "id": "flash_magenta",
+  "name": "Magenta Neon Dip",
+  "cat": "Color Flash & Burn",
+  "kind": "flash",
+  "arg": "#ec4899",
+  "file": "Color Flash & Burn/Magenta Neon Dip.mp4"
+ },
+ {
+  "id": "flash_cobalt",
+  "name": "Deep Cobalt Dip",
+  "cat": "Color Flash & Burn",
+  "kind": "flash",
+  "arg": "#2563eb",
+  "file": "Color Flash & Burn/Deep Cobalt Dip.mp4"
+ },
+ {
+  "id": "flash_sepia",
+  "name": "Warm Sepia Flash",
+  "cat": "Color Flash & Burn",
+  "kind": "flash",
+  "arg": "#926032",
+  "file": "Color Flash & Burn/Warm Sepia Flash.mp4"
+ },
+ {
+  "id": "flash_peach",
+  "name": "Peach Sunset Burn",
+  "cat": "Color Flash & Burn",
+  "kind": "flash",
+  "arg": "#fb923c",
+  "file": "Color Flash & Burn/Peach Sunset Burn.mp4"
+ },
+ {
+  "id": "flash_ice",
+  "name": "Arctic Ice Flash",
+  "cat": "Color Flash & Burn",
+  "kind": "flash",
+  "arg": "#e0f2fe",
+  "file": "Color Flash & Burn/Arctic Ice Flash.mp4"
+ },
+ {
+  "id": "flash_lime",
+  "name": "Acid Lime Dip",
+  "cat": "Color Flash & Burn",
+  "kind": "flash",
+  "arg": "#84cc16",
+  "file": "Color Flash & Burn/Acid Lime Dip.mp4"
+ },
+ {
+  "id": "flash_rose",
+  "name": "Soft Rose Gold Burn",
+  "cat": "Color Flash & Burn",
+  "kind": "flash",
+  "arg": "#fda4af",
+  "file": "Color Flash & Burn/Soft Rose Gold Burn.mp4"
+ },
+ {
+  "id": "zoom_in_cross",
+  "name": "Smooth Zoom In",
+  "cat": "Zoom & Squeeze",
+  "kind": "zoom",
+  "arg": "in:1.5:0",
+  "file": "Zoom & Squeeze/Smooth Zoom In.mp4"
+ },
+ {
+  "id": "zoom_in_deep",
+  "name": "Deep Punch Zoom In",
+  "cat": "Zoom & Squeeze",
+  "kind": "zoom",
+  "arg": "in:2.2:0",
+  "file": "Zoom & Squeeze/Deep Punch Zoom In.mp4"
+ },
+ {
+  "id": "zoom_in_blur",
+  "name": "Whip Zoom In Blur",
+  "cat": "Zoom & Squeeze",
+  "kind": "zoom",
+  "arg": "in:1.9:12",
+  "file": "Zoom & Squeeze/Whip Zoom In Blur.mp4"
+ },
+ {
+  "id": "zoom_out_cross",
+  "name": "Smooth Zoom Out",
+  "cat": "Zoom & Squeeze",
+  "kind": "zoom",
+  "arg": "out:1.5:0",
+  "file": "Zoom & Squeeze/Smooth Zoom Out.mp4"
+ },
+ {
+  "id": "zoom_out_deep",
+  "name": "Deep Pull Zoom Out",
+  "cat": "Zoom & Squeeze",
+  "kind": "zoom",
+  "arg": "out:2.2:0",
+  "file": "Zoom & Squeeze/Deep Pull Zoom Out.mp4"
+ },
+ {
+  "id": "zoom_out_blur",
+  "name": "Whip Zoom Out Blur",
+  "cat": "Zoom & Squeeze",
+  "kind": "zoom",
+  "arg": "out:1.9:12",
+  "file": "Zoom & Squeeze/Whip Zoom Out Blur.mp4"
+ },
+ {
+  "id": "zoom_push_tl",
+  "name": "Corner Zoom Top-Left",
+  "cat": "Zoom & Squeeze",
+  "kind": "zoom",
+  "arg": "tl:1.7:6",
+  "file": "Zoom & Squeeze/Corner Zoom Top-Left.mp4"
+ },
+ {
+  "id": "zoom_push_tr",
+  "name": "Corner Zoom Top-Right",
+  "cat": "Zoom & Squeeze",
+  "kind": "zoom",
+  "arg": "tr:1.7:6",
+  "file": "Zoom & Squeeze/Corner Zoom Top-Right.mp4"
+ },
+ {
+  "id": "zoom_push_bl",
+  "name": "Corner Zoom Bottom-Left",
+  "cat": "Zoom & Squeeze",
+  "kind": "zoom",
+  "arg": "bl:1.7:6",
+  "file": "Zoom & Squeeze/Corner Zoom Bottom-Left.mp4"
+ },
+ {
+  "id": "zoom_push_br",
+  "name": "Corner Zoom Bottom-Right",
+  "cat": "Zoom & Squeeze",
+  "kind": "zoom",
+  "arg": "br:1.7:6",
+  "file": "Zoom & Squeeze/Corner Zoom Bottom-Right.mp4"
+ },
+ {
+  "id": "zoom_pulse",
+  "name": "Snap Scale Pulse",
+  "cat": "Zoom & Squeeze",
+  "kind": "zoom",
+  "arg": "pulse:1.6:4",
+  "file": "Zoom & Squeeze/Snap Scale Pulse.mp4"
+ },
+ {
+  "id": "zoom_dolly_in",
+  "name": "Cinema Dolly Zoom In",
+  "cat": "Zoom & Squeeze",
+  "kind": "zoom",
+  "arg": "in:1.35:4",
+  "file": "Zoom & Squeeze/Cinema Dolly Zoom In.mp4"
+ },
+ {
+  "id": "zoom_dolly_out",
+  "name": "Cinema Dolly Zoom Out",
+  "cat": "Zoom & Squeeze",
+  "kind": "zoom",
+  "arg": "out:1.35:4",
+  "file": "Zoom & Squeeze/Cinema Dolly Zoom Out.mp4"
+ },
+ {
+  "id": "whip_pan_left",
+  "name": "Whip Pan Left",
+  "cat": "Spin & Whip Pan",
+  "kind": "whip",
+  "arg": "left:28",
+  "file": "Spin & Whip Pan/Whip Pan Left.mp4"
+ },
+ {
+  "id": "whip_pan_right",
+  "name": "Whip Pan Right",
+  "cat": "Spin & Whip Pan",
+  "kind": "whip",
+  "arg": "right:28",
+  "file": "Spin & Whip Pan/Whip Pan Right.mp4"
+ },
+ {
+  "id": "whip_pan_up",
+  "name": "Whip Pan Up",
+  "cat": "Spin & Whip Pan",
+  "kind": "whip",
+  "arg": "up:28",
+  "file": "Spin & Whip Pan/Whip Pan Up.mp4"
+ },
+ {
+  "id": "whip_pan_down",
+  "name": "Whip Pan Down",
+  "cat": "Spin & Whip Pan",
+  "kind": "whip",
+  "arg": "down:28",
+  "file": "Spin & Whip Pan/Whip Pan Down.mp4"
+ },
+ {
+  "id": "fast_whip_left",
+  "name": "Hyper Whip Left",
+  "cat": "Spin & Whip Pan",
+  "kind": "whip",
+  "arg": "left:54",
+  "file": "Spin & Whip Pan/Hyper Whip Left.mp4"
+ },
+ {
+  "id": "fast_whip_right",
+  "name": "Hyper Whip Right",
+  "cat": "Spin & Whip Pan",
+  "kind": "whip",
+  "arg": "right:54",
+  "file": "Spin & Whip Pan/Hyper Whip Right.mp4"
+ },
+ {
+  "id": "spin_cw_45",
+  "name": "Tilt Roll Clockwise 45",
+  "cat": "Spin & Whip Pan",
+  "kind": "spin",
+  "arg": "0.785",
+  "file": "Spin & Whip Pan/Tilt Roll Clockwise 45.mp4"
+ },
+ {
+  "id": "spin_ccw_45",
+  "name": "Tilt Roll Counter 45",
+  "cat": "Spin & Whip Pan",
+  "kind": "spin",
+  "arg": "-0.785",
+  "file": "Spin & Whip Pan/Tilt Roll Counter 45.mp4"
+ },
+ {
+  "id": "spin_cw_90",
+  "name": "Whip Spin Clockwise 90",
+  "cat": "Spin & Whip Pan",
+  "kind": "spin",
+  "arg": "1.571",
+  "file": "Spin & Whip Pan/Whip Spin Clockwise 90.mp4"
+ },
+ {
+  "id": "spin_ccw_90",
+  "name": "Whip Spin Counter 90",
+  "cat": "Spin & Whip Pan",
+  "kind": "spin",
+  "arg": "-1.571",
+  "file": "Spin & Whip Pan/Whip Spin Counter 90.mp4"
+ },
+ {
+  "id": "spin_cw_180",
+  "name": "Flip Spin Clockwise 180",
+  "cat": "Spin & Whip Pan",
+  "kind": "spin",
+  "arg": "3.142",
+  "file": "Spin & Whip Pan/Flip Spin Clockwise 180.mp4"
+ },
+ {
+  "id": "spin_ccw_180",
+  "name": "Flip Spin Counter 180",
+  "cat": "Spin & Whip Pan",
+  "kind": "spin",
+  "arg": "-3.142",
+  "file": "Spin & Whip Pan/Flip Spin Counter 180.mp4"
+ },
+ {
+  "id": "spin_cw_360",
+  "name": "Full Vortex Spin CW",
+  "cat": "Spin & Whip Pan",
+  "kind": "spin",
+  "arg": "6.283",
+  "file": "Spin & Whip Pan/Full Vortex Spin CW.mp4"
+ },
+ {
+  "id": "spin_ccw_360",
+  "name": "Full Vortex Spin CCW",
+  "cat": "Spin & Whip Pan",
+  "kind": "spin",
+  "arg": "-6.283",
+  "file": "Spin & Whip Pan/Full Vortex Spin CCW.mp4"
+ },
+ {
+  "id": "rgb_split_h",
+  "name": "RGB Split Horizontal",
+  "cat": "Glitch & Digital",
+  "kind": "glitch",
+  "arg": "h:16:fade",
+  "file": "Glitch & Digital/RGB Split Horizontal.mp4"
+ },
+ {
+  "id": "rgb_split_v",
+  "name": "RGB Split Vertical",
+  "cat": "Glitch & Digital",
+  "kind": "glitch",
+  "arg": "v:16:fade",
+  "file": "Glitch & Digital/RGB Split Vertical.mp4"
+ },
+ {
+  "id": "rgb_slice_l",
+  "name": "Chromatic Slice Left",
+  "cat": "Glitch & Digital",
+  "kind": "glitch",
+  "arg": "h:18:hlslice",
+  "file": "Glitch & Digital/Chromatic Slice Left.mp4"
+ },
+ {
+  "id": "rgb_slice_r",
+  "name": "Chromatic Slice Right",
+  "cat": "Glitch & Digital",
+  "kind": "glitch",
+  "arg": "h:18:hrslice",
+  "file": "Glitch & Digital/Chromatic Slice Right.mp4"
+ },
+ {
+  "id": "rgb_slice_u",
+  "name": "Chromatic Slice Up",
+  "cat": "Glitch & Digital",
+  "kind": "glitch",
+  "arg": "v:18:vuslice",
+  "file": "Glitch & Digital/Chromatic Slice Up.mp4"
+ },
+ {
+  "id": "rgb_slice_d",
+  "name": "Chromatic Slice Down",
+  "cat": "Glitch & Digital",
+  "kind": "glitch",
+  "arg": "v:18:vdslice",
+  "file": "Glitch & Digital/Chromatic Slice Down.mp4"
+ },
+ {
+  "id": "glitch_tear_h",
+  "name": "Digital Tear Horizontal",
+  "cat": "Glitch & Digital",
+  "kind": "glitch",
+  "arg": "h:28:hlwind",
+  "file": "Glitch & Digital/Digital Tear Horizontal.mp4"
+ },
+ {
+  "id": "glitch_tear_v",
+  "name": "Digital Tear Vertical",
+  "cat": "Glitch & Digital",
+  "kind": "glitch",
+  "arg": "v:28:vuwind",
+  "file": "Glitch & Digital/Digital Tear Vertical.mp4"
+ },
+ {
+  "id": "cyber_pixel",
+  "name": "Cyber RGB Pixelize",
+  "cat": "Glitch & Digital",
+  "kind": "glitch",
+  "arg": "h:22:pixelize",
+  "file": "Glitch & Digital/Cyber RGB Pixelize.mp4"
+ },
+ {
+  "id": "vhs_static",
+  "name": "VHS Static Noise Burst",
+  "cat": "Glitch & Digital",
+  "kind": "glitch",
+  "arg": "noise:28:dissolve",
+  "file": "Glitch & Digital/VHS Static Noise Burst.mp4"
+ },
+ {
+  "id": "signal_drop",
+  "name": "Signal Loss Dip",
+  "cat": "Glitch & Digital",
+  "kind": "glitch",
+  "arg": "noise:36:fadeblack",
+  "file": "Glitch & Digital/Signal Loss Dip.mp4"
+ },
+ {
+  "id": "bad_sync",
+  "name": "Scan Sync Offset",
+  "cat": "Glitch & Digital",
+  "kind": "glitch",
+  "arg": "h:34:smoothleft",
+  "file": "Glitch & Digital/Scan Sync Offset.mp4"
+ },
+ {
+  "id": "bad_sync_r",
+  "name": "Reverse Sync Offset",
+  "cat": "Glitch & Digital",
+  "kind": "glitch",
+  "arg": "h:34:smoothright",
+  "file": "Glitch & Digital/Reverse Sync Offset.mp4"
+ },
+ {
+  "id": "chromatic_blur",
+  "name": "Chromatic Lens Blur",
+  "cat": "Glitch & Digital",
+  "kind": "glitch",
+  "arg": "blur:20:fade",
+  "file": "Glitch & Digital/Chromatic Lens Blur.mp4"
+ },
+ {
+  "id": "lm_triangle_iris_open",
+  "name": "Triangle Iris Open",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_triangle_iris_open.png",
+  "file": "Cross, Stars & Shapes/Triangle Iris Open.mp4"
+ },
+ {
+  "id": "lm_triangle_iris_close",
+  "name": "Triangle Iris Close",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_triangle_iris_close.png",
+  "file": "Cross, Stars & Shapes/Triangle Iris Close.mp4"
+ },
+ {
+  "id": "lm_triangle_iris_open_rot_30",
+  "name": "Triangle Iris Open Rot 30",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_triangle_iris_open_rot_30.png",
+  "file": "Cross, Stars & Shapes/Triangle Iris Open Rot 30.mp4"
+ },
+ {
+  "id": "lm_triangle_iris_close_rot_30",
+  "name": "Triangle Iris Close Rot 30",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_triangle_iris_close_rot_30.png",
+  "file": "Cross, Stars & Shapes/Triangle Iris Close Rot 30.mp4"
+ },
+ {
+  "id": "lm_triangle_iris_open_rot_45",
+  "name": "Triangle Iris Open Rot 45",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_triangle_iris_open_rot_45.png",
+  "file": "Cross, Stars & Shapes/Triangle Iris Open Rot 45.mp4"
+ },
+ {
+  "id": "lm_triangle_iris_close_rot_45",
+  "name": "Triangle Iris Close Rot 45",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_triangle_iris_close_rot_45.png",
+  "file": "Cross, Stars & Shapes/Triangle Iris Close Rot 45.mp4"
+ },
+ {
+  "id": "lm_3_point_star_open",
+  "name": "3-Point Star Open",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_3_point_star_open.png",
+  "file": "Cross, Stars & Shapes/3-Point Star Open.mp4"
+ },
+ {
+  "id": "lm_3_point_star_close",
+  "name": "3-Point Star Close",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_3_point_star_close.png",
+  "file": "Cross, Stars & Shapes/3-Point Star Close.mp4"
+ },
+ {
+  "id": "lm_diamond_iris_open_rot_30",
+  "name": "Diamond Iris Open Rot 30",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_diamond_iris_open_rot_30.png",
+  "file": "Cross, Stars & Shapes/Diamond Iris Open Rot 30.mp4"
+ },
+ {
+  "id": "lm_diamond_iris_close_rot_30",
+  "name": "Diamond Iris Close Rot 30",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_diamond_iris_close_rot_30.png",
+  "file": "Cross, Stars & Shapes/Diamond Iris Close Rot 30.mp4"
+ },
+ {
+  "id": "lm_4_point_star_open",
+  "name": "4-Point Star Open",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_4_point_star_open.png",
+  "file": "Cross, Stars & Shapes/4-Point Star Open.mp4"
+ },
+ {
+  "id": "lm_4_point_star_close",
+  "name": "4-Point Star Close",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_4_point_star_close.png",
+  "file": "Cross, Stars & Shapes/4-Point Star Close.mp4"
+ },
+ {
+  "id": "lm_5_point_star_open",
+  "name": "5-Point Star Open",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_5_point_star_open.png",
+  "file": "Cross, Stars & Shapes/5-Point Star Open.mp4"
+ },
+ {
+  "id": "lm_5_point_star_close",
+  "name": "5-Point Star Close",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_5_point_star_close.png",
+  "file": "Cross, Stars & Shapes/5-Point Star Close.mp4"
+ },
+ {
+  "id": "lm_5_petal_blossom_open",
+  "name": "5-Petal Blossom Open",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_5_petal_blossom_open.png",
+  "file": "Cross, Stars & Shapes/5-Petal Blossom Open.mp4"
+ },
+ {
+  "id": "lm_5_petal_blossom_close",
+  "name": "5-Petal Blossom Close",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_5_petal_blossom_close.png",
+  "file": "Cross, Stars & Shapes/5-Petal Blossom Close.mp4"
+ },
+ {
+  "id": "lm_6_point_star_open",
+  "name": "6-Point Star Open",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_6_point_star_open.png",
+  "file": "Cross, Stars & Shapes/6-Point Star Open.mp4"
+ },
+ {
+  "id": "lm_6_point_star_close",
+  "name": "6-Point Star Close",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_6_point_star_close.png",
+  "file": "Cross, Stars & Shapes/6-Point Star Close.mp4"
+ },
+ {
+  "id": "lm_7_point_star_open",
+  "name": "7-Point Star Open",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_7_point_star_open.png",
+  "file": "Cross, Stars & Shapes/7-Point Star Open.mp4"
+ },
+ {
+  "id": "lm_7_point_star_close",
+  "name": "7-Point Star Close",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_7_point_star_close.png",
+  "file": "Cross, Stars & Shapes/7-Point Star Close.mp4"
+ },
+ {
+  "id": "lm_8_point_star_open",
+  "name": "8-Point Star Open",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_8_point_star_open.png",
+  "file": "Cross, Stars & Shapes/8-Point Star Open.mp4"
+ },
+ {
+  "id": "lm_8_point_star_close",
+  "name": "8-Point Star Close",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_8_point_star_close.png",
+  "file": "Cross, Stars & Shapes/8-Point Star Close.mp4"
+ },
+ {
+  "id": "lm_10_point_star_open",
+  "name": "10-Point Star Open",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_10_point_star_open.png",
+  "file": "Cross, Stars & Shapes/10-Point Star Open.mp4"
+ },
+ {
+  "id": "lm_10_point_star_close",
+  "name": "10-Point Star Close",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_10_point_star_close.png",
+  "file": "Cross, Stars & Shapes/10-Point Star Close.mp4"
+ },
+ {
+  "id": "lm_12_point_star_open",
+  "name": "12-Point Star Open",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_12_point_star_open.png",
+  "file": "Cross, Stars & Shapes/12-Point Star Open.mp4"
+ },
+ {
+  "id": "lm_12_point_star_close",
+  "name": "12-Point Star Close",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_12_point_star_close.png",
+  "file": "Cross, Stars & Shapes/12-Point Star Close.mp4"
+ },
+ {
+  "id": "lm_heart_iris_open",
+  "name": "Heart Iris Open",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_heart_iris_open.png",
+  "file": "Cross, Stars & Shapes/Heart Iris Open.mp4"
+ },
+ {
+  "id": "lm_heart_iris_close",
+  "name": "Heart Iris Close",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_heart_iris_close.png",
+  "file": "Cross, Stars & Shapes/Heart Iris Close.mp4"
+ },
+ {
+  "id": "lm_butterfly_wing_wipe",
+  "name": "Butterfly Wing Wipe",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_butterfly_wing_wipe.png",
+  "file": "Cross, Stars & Shapes/Butterfly Wing Wipe.mp4"
+ },
+ {
+  "id": "lm_keyhole_reveal",
+  "name": "Keyhole Reveal",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_keyhole_reveal.png",
+  "file": "Cross, Stars & Shapes/Keyhole Reveal.mp4"
+ },
+ {
+  "id": "lm_arch_rise_reveal",
+  "name": "Arch Rise Reveal",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_arch_rise_reveal.png",
+  "file": "Cross, Stars & Shapes/Arch Rise Reveal.mp4"
+ },
+ {
+  "id": "lm_cross_expand_plus",
+  "name": "Cross Expand Plus",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_cross_expand_plus.png",
+  "file": "Cross, Stars & Shapes/Cross Expand Plus.mp4"
+ },
+ {
+  "id": "lm_cross_collapse_plus",
+  "name": "Cross Collapse Plus",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_cross_collapse_plus.png",
+  "file": "Cross, Stars & Shapes/Cross Collapse Plus.mp4"
+ },
+ {
+  "id": "lm_diagonal_x_open",
+  "name": "Diagonal X Open",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_diagonal_x_open.png",
+  "file": "Cross, Stars & Shapes/Diagonal X Open.mp4"
+ },
+ {
+  "id": "lm_diagonal_x_close",
+  "name": "Diagonal X Close",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_diagonal_x_close.png",
+  "file": "Cross, Stars & Shapes/Diagonal X Close.mp4"
+ },
+ {
+  "id": "lm_bowtie_vertical",
+  "name": "BowTie Vertical",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_bowtie_vertical.png",
+  "file": "Cross, Stars & Shapes/BowTie Vertical.mp4"
+ },
+ {
+  "id": "lm_bowtie_horizontal",
+  "name": "BowTie Horizontal",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_bowtie_horizontal.png",
+  "file": "Cross, Stars & Shapes/BowTie Horizontal.mp4"
+ },
+ {
+  "id": "lm_hourglass_pinch_v",
+  "name": "Hourglass Pinch V",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_hourglass_pinch_v.png",
+  "file": "Cross, Stars & Shapes/Hourglass Pinch V.mp4"
+ },
+ {
+  "id": "lm_hourglass_pinch_h",
+  "name": "Hourglass Pinch H",
+  "cat": "Cross, Stars & Shapes",
+  "kind": "luma",
+  "arg": "lm_hourglass_pinch_h.png",
+  "file": "Cross, Stars & Shapes/Hourglass Pinch H.mp4"
+ },
+ {
+  "id": "lm_spotlight_top_left_open",
+  "name": "Spotlight Top-Left Open",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_spotlight_top_left_open.png",
+  "file": "Circles & Radial/Spotlight Top-Left Open.mp4"
+ },
+ {
+  "id": "lm_spotlight_top_left_close",
+  "name": "Spotlight Top-Left Close",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_spotlight_top_left_close.png",
+  "file": "Circles & Radial/Spotlight Top-Left Close.mp4"
+ },
+ {
+  "id": "lm_spotlight_top_right_open",
+  "name": "Spotlight Top-Right Open",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_spotlight_top_right_open.png",
+  "file": "Circles & Radial/Spotlight Top-Right Open.mp4"
+ },
+ {
+  "id": "lm_spotlight_top_right_close",
+  "name": "Spotlight Top-Right Close",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_spotlight_top_right_close.png",
+  "file": "Circles & Radial/Spotlight Top-Right Close.mp4"
+ },
+ {
+  "id": "lm_spotlight_bottom_left_open",
+  "name": "Spotlight Bottom-Left Open",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_spotlight_bottom_left_open.png",
+  "file": "Circles & Radial/Spotlight Bottom-Left Open.mp4"
+ },
+ {
+  "id": "lm_spotlight_bottom_left_close",
+  "name": "Spotlight Bottom-Left Close",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_spotlight_bottom_left_close.png",
+  "file": "Circles & Radial/Spotlight Bottom-Left Close.mp4"
+ },
+ {
+  "id": "lm_spotlight_bottom_right_open",
+  "name": "Spotlight Bottom-Right Open",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_spotlight_bottom_right_open.png",
+  "file": "Circles & Radial/Spotlight Bottom-Right Open.mp4"
+ },
+ {
+  "id": "lm_spotlight_bottom_right_close",
+  "name": "Spotlight Bottom-Right Close",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_spotlight_bottom_right_close.png",
+  "file": "Circles & Radial/Spotlight Bottom-Right Close.mp4"
+ },
+ {
+  "id": "lm_spotlight_left_spotlight_open",
+  "name": "Spotlight Left Spotlight Open",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_spotlight_left_spotlight_open.png",
+  "file": "Circles & Radial/Spotlight Left Spotlight Open.mp4"
+ },
+ {
+  "id": "lm_spotlight_left_spotlight_close",
+  "name": "Spotlight Left Spotlight Close",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_spotlight_left_spotlight_close.png",
+  "file": "Circles & Radial/Spotlight Left Spotlight Close.mp4"
+ },
+ {
+  "id": "lm_spotlight_right_spotlight_open",
+  "name": "Spotlight Right Spotlight Open",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_spotlight_right_spotlight_open.png",
+  "file": "Circles & Radial/Spotlight Right Spotlight Open.mp4"
+ },
+ {
+  "id": "lm_spotlight_right_spotlight_close",
+  "name": "Spotlight Right Spotlight Close",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_spotlight_right_spotlight_close.png",
+  "file": "Circles & Radial/Spotlight Right Spotlight Close.mp4"
+ },
+ {
+  "id": "lm_spotlight_top_dome_open",
+  "name": "Spotlight Top Dome Open",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_spotlight_top_dome_open.png",
+  "file": "Circles & Radial/Spotlight Top Dome Open.mp4"
+ },
+ {
+  "id": "lm_spotlight_top_dome_close",
+  "name": "Spotlight Top Dome Close",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_spotlight_top_dome_close.png",
+  "file": "Circles & Radial/Spotlight Top Dome Close.mp4"
+ },
+ {
+  "id": "lm_spotlight_bottom_rise_close",
+  "name": "Spotlight Bottom Rise Close",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_spotlight_bottom_rise_close.png",
+  "file": "Circles & Radial/Spotlight Bottom Rise Close.mp4"
+ },
+ {
+  "id": "lm_wide_lens_open",
+  "name": "Wide Lens Open",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_wide_lens_open.png",
+  "file": "Circles & Radial/Wide Lens Open.mp4"
+ },
+ {
+  "id": "lm_wide_lens_close",
+  "name": "Wide Lens Close",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_wide_lens_close.png",
+  "file": "Circles & Radial/Wide Lens Close.mp4"
+ },
+ {
+  "id": "lm_concentric_rings_2x",
+  "name": "Concentric Rings 2x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_concentric_rings_2x.png",
+  "file": "Circles & Radial/Concentric Rings 2x.mp4"
+ },
+ {
+  "id": "lm_hypno_sine_rings_2x",
+  "name": "Hypno Sine Rings 2x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_hypno_sine_rings_2x.png",
+  "file": "Circles & Radial/Hypno Sine Rings 2x.mp4"
+ },
+ {
+  "id": "lm_pulse_rings_reverse_2x",
+  "name": "Pulse Rings Reverse 2x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_pulse_rings_reverse_2x.png",
+  "file": "Circles & Radial/Pulse Rings Reverse 2x.mp4"
+ },
+ {
+  "id": "lm_concentric_rings_3x",
+  "name": "Concentric Rings 3x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_concentric_rings_3x.png",
+  "file": "Circles & Radial/Concentric Rings 3x.mp4"
+ },
+ {
+  "id": "lm_hypno_sine_rings_3x",
+  "name": "Hypno Sine Rings 3x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_hypno_sine_rings_3x.png",
+  "file": "Circles & Radial/Hypno Sine Rings 3x.mp4"
+ },
+ {
+  "id": "lm_pulse_rings_reverse_3x",
+  "name": "Pulse Rings Reverse 3x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_pulse_rings_reverse_3x.png",
+  "file": "Circles & Radial/Pulse Rings Reverse 3x.mp4"
+ },
+ {
+  "id": "lm_concentric_rings_4x",
+  "name": "Concentric Rings 4x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_concentric_rings_4x.png",
+  "file": "Circles & Radial/Concentric Rings 4x.mp4"
+ },
+ {
+  "id": "lm_hypno_sine_rings_4x",
+  "name": "Hypno Sine Rings 4x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_hypno_sine_rings_4x.png",
+  "file": "Circles & Radial/Hypno Sine Rings 4x.mp4"
+ },
+ {
+  "id": "lm_pulse_rings_reverse_4x",
+  "name": "Pulse Rings Reverse 4x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_pulse_rings_reverse_4x.png",
+  "file": "Circles & Radial/Pulse Rings Reverse 4x.mp4"
+ },
+ {
+  "id": "lm_concentric_rings_5x",
+  "name": "Concentric Rings 5x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_concentric_rings_5x.png",
+  "file": "Circles & Radial/Concentric Rings 5x.mp4"
+ },
+ {
+  "id": "lm_hypno_sine_rings_5x",
+  "name": "Hypno Sine Rings 5x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_hypno_sine_rings_5x.png",
+  "file": "Circles & Radial/Hypno Sine Rings 5x.mp4"
+ },
+ {
+  "id": "lm_pulse_rings_reverse_5x",
+  "name": "Pulse Rings Reverse 5x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_pulse_rings_reverse_5x.png",
+  "file": "Circles & Radial/Pulse Rings Reverse 5x.mp4"
+ },
+ {
+  "id": "lm_concentric_rings_6x",
+  "name": "Concentric Rings 6x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_concentric_rings_6x.png",
+  "file": "Circles & Radial/Concentric Rings 6x.mp4"
+ },
+ {
+  "id": "lm_hypno_sine_rings_6x",
+  "name": "Hypno Sine Rings 6x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_hypno_sine_rings_6x.png",
+  "file": "Circles & Radial/Hypno Sine Rings 6x.mp4"
+ },
+ {
+  "id": "lm_pulse_rings_reverse_6x",
+  "name": "Pulse Rings Reverse 6x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_pulse_rings_reverse_6x.png",
+  "file": "Circles & Radial/Pulse Rings Reverse 6x.mp4"
+ },
+ {
+  "id": "lm_concentric_rings_8x",
+  "name": "Concentric Rings 8x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_concentric_rings_8x.png",
+  "file": "Circles & Radial/Concentric Rings 8x.mp4"
+ },
+ {
+  "id": "lm_hypno_sine_rings_8x",
+  "name": "Hypno Sine Rings 8x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_hypno_sine_rings_8x.png",
+  "file": "Circles & Radial/Hypno Sine Rings 8x.mp4"
+ },
+ {
+  "id": "lm_pulse_rings_reverse_8x",
+  "name": "Pulse Rings Reverse 8x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_pulse_rings_reverse_8x.png",
+  "file": "Circles & Radial/Pulse Rings Reverse 8x.mp4"
+ },
+ {
+  "id": "lm_concentric_rings_10x",
+  "name": "Concentric Rings 10x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_concentric_rings_10x.png",
+  "file": "Circles & Radial/Concentric Rings 10x.mp4"
+ },
+ {
+  "id": "lm_hypno_sine_rings_10x",
+  "name": "Hypno Sine Rings 10x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_hypno_sine_rings_10x.png",
+  "file": "Circles & Radial/Hypno Sine Rings 10x.mp4"
+ },
+ {
+  "id": "lm_pulse_rings_reverse_10x",
+  "name": "Pulse Rings Reverse 10x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_pulse_rings_reverse_10x.png",
+  "file": "Circles & Radial/Pulse Rings Reverse 10x.mp4"
+ },
+ {
+  "id": "lm_concentric_rings_12x",
+  "name": "Concentric Rings 12x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_concentric_rings_12x.png",
+  "file": "Circles & Radial/Concentric Rings 12x.mp4"
+ },
+ {
+  "id": "lm_hypno_sine_rings_12x",
+  "name": "Hypno Sine Rings 12x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_hypno_sine_rings_12x.png",
+  "file": "Circles & Radial/Hypno Sine Rings 12x.mp4"
+ },
+ {
+  "id": "lm_pulse_rings_reverse_12x",
+  "name": "Pulse Rings Reverse 12x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_pulse_rings_reverse_12x.png",
+  "file": "Circles & Radial/Pulse Rings Reverse 12x.mp4"
+ },
+ {
+  "id": "lm_concentric_rings_16x",
+  "name": "Concentric Rings 16x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_concentric_rings_16x.png",
+  "file": "Circles & Radial/Concentric Rings 16x.mp4"
+ },
+ {
+  "id": "lm_hypno_sine_rings_16x",
+  "name": "Hypno Sine Rings 16x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_hypno_sine_rings_16x.png",
+  "file": "Circles & Radial/Hypno Sine Rings 16x.mp4"
+ },
+ {
+  "id": "lm_pulse_rings_reverse_16x",
+  "name": "Pulse Rings Reverse 16x",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_pulse_rings_reverse_16x.png",
+  "file": "Circles & Radial/Pulse Rings Reverse 16x.mp4"
+ },
+ {
+  "id": "lm_radar_sweep_ccw_1_beam",
+  "name": "Radar Sweep CCW 1-Beam",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_radar_sweep_ccw_1_beam.png",
+  "file": "Circles & Radial/Radar Sweep CCW 1-Beam.mp4"
+ },
+ {
+  "id": "lm_symmetric_fan_1_blade",
+  "name": "Symmetric Fan 1-Blade",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_symmetric_fan_1_blade.png",
+  "file": "Spirals & Vortex/Symmetric Fan 1-Blade.mp4"
+ },
+ {
+  "id": "lm_radar_sweep_2_beam",
+  "name": "Radar Sweep 2-Beam",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_radar_sweep_2_beam.png",
+  "file": "Circles & Radial/Radar Sweep 2-Beam.mp4"
+ },
+ {
+  "id": "lm_radar_sweep_ccw_2_beam",
+  "name": "Radar Sweep CCW 2-Beam",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_radar_sweep_ccw_2_beam.png",
+  "file": "Circles & Radial/Radar Sweep CCW 2-Beam.mp4"
+ },
+ {
+  "id": "lm_symmetric_fan_2_blade",
+  "name": "Symmetric Fan 2-Blade",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_symmetric_fan_2_blade.png",
+  "file": "Spirals & Vortex/Symmetric Fan 2-Blade.mp4"
+ },
+ {
+  "id": "lm_radar_sweep_3_beam",
+  "name": "Radar Sweep 3-Beam",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_radar_sweep_3_beam.png",
+  "file": "Circles & Radial/Radar Sweep 3-Beam.mp4"
+ },
+ {
+  "id": "lm_radar_sweep_ccw_3_beam",
+  "name": "Radar Sweep CCW 3-Beam",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_radar_sweep_ccw_3_beam.png",
+  "file": "Circles & Radial/Radar Sweep CCW 3-Beam.mp4"
+ },
+ {
+  "id": "lm_symmetric_fan_3_blade",
+  "name": "Symmetric Fan 3-Blade",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_symmetric_fan_3_blade.png",
+  "file": "Spirals & Vortex/Symmetric Fan 3-Blade.mp4"
+ },
+ {
+  "id": "lm_radar_sweep_4_beam",
+  "name": "Radar Sweep 4-Beam",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_radar_sweep_4_beam.png",
+  "file": "Circles & Radial/Radar Sweep 4-Beam.mp4"
+ },
+ {
+  "id": "lm_radar_sweep_ccw_4_beam",
+  "name": "Radar Sweep CCW 4-Beam",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_radar_sweep_ccw_4_beam.png",
+  "file": "Circles & Radial/Radar Sweep CCW 4-Beam.mp4"
+ },
+ {
+  "id": "lm_symmetric_fan_4_blade",
+  "name": "Symmetric Fan 4-Blade",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_symmetric_fan_4_blade.png",
+  "file": "Spirals & Vortex/Symmetric Fan 4-Blade.mp4"
+ },
+ {
+  "id": "lm_radar_sweep_5_beam",
+  "name": "Radar Sweep 5-Beam",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_radar_sweep_5_beam.png",
+  "file": "Circles & Radial/Radar Sweep 5-Beam.mp4"
+ },
+ {
+  "id": "lm_radar_sweep_ccw_5_beam",
+  "name": "Radar Sweep CCW 5-Beam",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_radar_sweep_ccw_5_beam.png",
+  "file": "Circles & Radial/Radar Sweep CCW 5-Beam.mp4"
+ },
+ {
+  "id": "lm_symmetric_fan_5_blade",
+  "name": "Symmetric Fan 5-Blade",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_symmetric_fan_5_blade.png",
+  "file": "Spirals & Vortex/Symmetric Fan 5-Blade.mp4"
+ },
+ {
+  "id": "lm_radar_sweep_6_beam",
+  "name": "Radar Sweep 6-Beam",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_radar_sweep_6_beam.png",
+  "file": "Circles & Radial/Radar Sweep 6-Beam.mp4"
+ },
+ {
+  "id": "lm_radar_sweep_ccw_6_beam",
+  "name": "Radar Sweep CCW 6-Beam",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_radar_sweep_ccw_6_beam.png",
+  "file": "Circles & Radial/Radar Sweep CCW 6-Beam.mp4"
+ },
+ {
+  "id": "lm_symmetric_fan_6_blade",
+  "name": "Symmetric Fan 6-Blade",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_symmetric_fan_6_blade.png",
+  "file": "Spirals & Vortex/Symmetric Fan 6-Blade.mp4"
+ },
+ {
+  "id": "lm_radar_sweep_8_beam",
+  "name": "Radar Sweep 8-Beam",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_radar_sweep_8_beam.png",
+  "file": "Circles & Radial/Radar Sweep 8-Beam.mp4"
+ },
+ {
+  "id": "lm_radar_sweep_ccw_8_beam",
+  "name": "Radar Sweep CCW 8-Beam",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_radar_sweep_ccw_8_beam.png",
+  "file": "Circles & Radial/Radar Sweep CCW 8-Beam.mp4"
+ },
+ {
+  "id": "lm_symmetric_fan_8_blade",
+  "name": "Symmetric Fan 8-Blade",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_symmetric_fan_8_blade.png",
+  "file": "Spirals & Vortex/Symmetric Fan 8-Blade.mp4"
+ },
+ {
+  "id": "lm_radar_sweep_12_beam",
+  "name": "Radar Sweep 12-Beam",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_radar_sweep_12_beam.png",
+  "file": "Circles & Radial/Radar Sweep 12-Beam.mp4"
+ },
+ {
+  "id": "lm_radar_sweep_ccw_12_beam",
+  "name": "Radar Sweep CCW 12-Beam",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_radar_sweep_ccw_12_beam.png",
+  "file": "Circles & Radial/Radar Sweep CCW 12-Beam.mp4"
+ },
+ {
+  "id": "lm_symmetric_fan_12_blade",
+  "name": "Symmetric Fan 12-Blade",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_symmetric_fan_12_blade.png",
+  "file": "Spirals & Vortex/Symmetric Fan 12-Blade.mp4"
+ },
+ {
+  "id": "lm_radar_sweep_16_beam",
+  "name": "Radar Sweep 16-Beam",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_radar_sweep_16_beam.png",
+  "file": "Circles & Radial/Radar Sweep 16-Beam.mp4"
+ },
+ {
+  "id": "lm_radar_sweep_ccw_16_beam",
+  "name": "Radar Sweep CCW 16-Beam",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_radar_sweep_ccw_16_beam.png",
+  "file": "Circles & Radial/Radar Sweep CCW 16-Beam.mp4"
+ },
+ {
+  "id": "lm_symmetric_fan_16_blade",
+  "name": "Symmetric Fan 16-Blade",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_symmetric_fan_16_blade.png",
+  "file": "Spirals & Vortex/Symmetric Fan 16-Blade.mp4"
+ },
+ {
+  "id": "lm_dual_ripple_close",
+  "name": "Dual Ripple Close",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_dual_ripple_close.png",
+  "file": "Circles & Radial/Dual Ripple Close.mp4"
+ },
+ {
+  "id": "lm_dual_burst_close",
+  "name": "Dual Burst Close",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_dual_burst_close.png",
+  "file": "Circles & Radial/Dual Burst Close.mp4"
+ },
+ {
+  "id": "lm_dual_collision_close",
+  "name": "Dual Collision Close",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_dual_collision_close.png",
+  "file": "Circles & Radial/Dual Collision Close.mp4"
+ },
+ {
+  "id": "lm_dual_ripple_wide",
+  "name": "Dual Ripple Wide",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_dual_ripple_wide.png",
+  "file": "Circles & Radial/Dual Ripple Wide.mp4"
+ },
+ {
+  "id": "lm_dual_burst_wide",
+  "name": "Dual Burst Wide",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_dual_burst_wide.png",
+  "file": "Circles & Radial/Dual Burst Wide.mp4"
+ },
+ {
+  "id": "lm_dual_collision_wide",
+  "name": "Dual Collision Wide",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_dual_collision_wide.png",
+  "file": "Circles & Radial/Dual Collision Wide.mp4"
+ },
+ {
+  "id": "lm_dual_ripple_edge",
+  "name": "Dual Ripple Edge",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_dual_ripple_edge.png",
+  "file": "Circles & Radial/Dual Ripple Edge.mp4"
+ },
+ {
+  "id": "lm_dual_burst_edge",
+  "name": "Dual Burst Edge",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_dual_burst_edge.png",
+  "file": "Circles & Radial/Dual Burst Edge.mp4"
+ },
+ {
+  "id": "lm_dual_collision_edge",
+  "name": "Dual Collision Edge",
+  "cat": "Circles & Radial",
+  "kind": "luma",
+  "arg": "lm_dual_collision_edge.png",
+  "file": "Circles & Radial/Dual Collision Edge.mp4"
+ },
+ {
+  "id": "lm_gentle_spiral_1_arm_cw",
+  "name": "Gentle Spiral 1-Arm CW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_gentle_spiral_1_arm_cw.png",
+  "file": "Spirals & Vortex/Gentle Spiral 1-Arm CW.mp4"
+ },
+ {
+  "id": "lm_gentle_spiral_1_arm_ccw",
+  "name": "Gentle Spiral 1-Arm CCW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_gentle_spiral_1_arm_ccw.png",
+  "file": "Spirals & Vortex/Gentle Spiral 1-Arm CCW.mp4"
+ },
+ {
+  "id": "lm_tight_spiral_1_arm_cw",
+  "name": "Tight Spiral 1-Arm CW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_tight_spiral_1_arm_cw.png",
+  "file": "Spirals & Vortex/Tight Spiral 1-Arm CW.mp4"
+ },
+ {
+  "id": "lm_tight_spiral_1_arm_ccw",
+  "name": "Tight Spiral 1-Arm CCW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_tight_spiral_1_arm_ccw.png",
+  "file": "Spirals & Vortex/Tight Spiral 1-Arm CCW.mp4"
+ },
+ {
+  "id": "lm_deep_spiral_1_arm_cw",
+  "name": "Deep Spiral 1-Arm CW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_deep_spiral_1_arm_cw.png",
+  "file": "Spirals & Vortex/Deep Spiral 1-Arm CW.mp4"
+ },
+ {
+  "id": "lm_deep_spiral_1_arm_ccw",
+  "name": "Deep Spiral 1-Arm CCW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_deep_spiral_1_arm_ccw.png",
+  "file": "Spirals & Vortex/Deep Spiral 1-Arm CCW.mp4"
+ },
+ {
+  "id": "lm_vortex_pull_1_arm",
+  "name": "Vortex Pull 1-Arm",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_vortex_pull_1_arm.png",
+  "file": "Spirals & Vortex/Vortex Pull 1-Arm.mp4"
+ },
+ {
+  "id": "lm_vortex_inverse_1_arm",
+  "name": "Vortex Inverse 1-Arm",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_vortex_inverse_1_arm.png",
+  "file": "Spirals & Vortex/Vortex Inverse 1-Arm.mp4"
+ },
+ {
+  "id": "lm_gentle_spiral_2_arm_cw",
+  "name": "Gentle Spiral 2-Arm CW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_gentle_spiral_2_arm_cw.png",
+  "file": "Spirals & Vortex/Gentle Spiral 2-Arm CW.mp4"
+ },
+ {
+  "id": "lm_gentle_spiral_2_arm_ccw",
+  "name": "Gentle Spiral 2-Arm CCW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_gentle_spiral_2_arm_ccw.png",
+  "file": "Spirals & Vortex/Gentle Spiral 2-Arm CCW.mp4"
+ },
+ {
+  "id": "lm_tight_spiral_2_arm_cw",
+  "name": "Tight Spiral 2-Arm CW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_tight_spiral_2_arm_cw.png",
+  "file": "Spirals & Vortex/Tight Spiral 2-Arm CW.mp4"
+ },
+ {
+  "id": "lm_tight_spiral_2_arm_ccw",
+  "name": "Tight Spiral 2-Arm CCW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_tight_spiral_2_arm_ccw.png",
+  "file": "Spirals & Vortex/Tight Spiral 2-Arm CCW.mp4"
+ },
+ {
+  "id": "lm_deep_spiral_2_arm_cw",
+  "name": "Deep Spiral 2-Arm CW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_deep_spiral_2_arm_cw.png",
+  "file": "Spirals & Vortex/Deep Spiral 2-Arm CW.mp4"
+ },
+ {
+  "id": "lm_deep_spiral_2_arm_ccw",
+  "name": "Deep Spiral 2-Arm CCW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_deep_spiral_2_arm_ccw.png",
+  "file": "Spirals & Vortex/Deep Spiral 2-Arm CCW.mp4"
+ },
+ {
+  "id": "lm_vortex_pull_2_arm",
+  "name": "Vortex Pull 2-Arm",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_vortex_pull_2_arm.png",
+  "file": "Spirals & Vortex/Vortex Pull 2-Arm.mp4"
+ },
+ {
+  "id": "lm_vortex_inverse_2_arm",
+  "name": "Vortex Inverse 2-Arm",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_vortex_inverse_2_arm.png",
+  "file": "Spirals & Vortex/Vortex Inverse 2-Arm.mp4"
+ },
+ {
+  "id": "lm_gentle_spiral_3_arm_cw",
+  "name": "Gentle Spiral 3-Arm CW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_gentle_spiral_3_arm_cw.png",
+  "file": "Spirals & Vortex/Gentle Spiral 3-Arm CW.mp4"
+ },
+ {
+  "id": "lm_gentle_spiral_3_arm_ccw",
+  "name": "Gentle Spiral 3-Arm CCW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_gentle_spiral_3_arm_ccw.png",
+  "file": "Spirals & Vortex/Gentle Spiral 3-Arm CCW.mp4"
+ },
+ {
+  "id": "lm_tight_spiral_3_arm_cw",
+  "name": "Tight Spiral 3-Arm CW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_tight_spiral_3_arm_cw.png",
+  "file": "Spirals & Vortex/Tight Spiral 3-Arm CW.mp4"
+ },
+ {
+  "id": "lm_tight_spiral_3_arm_ccw",
+  "name": "Tight Spiral 3-Arm CCW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_tight_spiral_3_arm_ccw.png",
+  "file": "Spirals & Vortex/Tight Spiral 3-Arm CCW.mp4"
+ },
+ {
+  "id": "lm_deep_spiral_3_arm_cw",
+  "name": "Deep Spiral 3-Arm CW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_deep_spiral_3_arm_cw.png",
+  "file": "Spirals & Vortex/Deep Spiral 3-Arm CW.mp4"
+ },
+ {
+  "id": "lm_deep_spiral_3_arm_ccw",
+  "name": "Deep Spiral 3-Arm CCW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_deep_spiral_3_arm_ccw.png",
+  "file": "Spirals & Vortex/Deep Spiral 3-Arm CCW.mp4"
+ },
+ {
+  "id": "lm_vortex_pull_3_arm",
+  "name": "Vortex Pull 3-Arm",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_vortex_pull_3_arm.png",
+  "file": "Spirals & Vortex/Vortex Pull 3-Arm.mp4"
+ },
+ {
+  "id": "lm_vortex_inverse_3_arm",
+  "name": "Vortex Inverse 3-Arm",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_vortex_inverse_3_arm.png",
+  "file": "Spirals & Vortex/Vortex Inverse 3-Arm.mp4"
+ },
+ {
+  "id": "lm_gentle_spiral_4_arm_cw",
+  "name": "Gentle Spiral 4-Arm CW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_gentle_spiral_4_arm_cw.png",
+  "file": "Spirals & Vortex/Gentle Spiral 4-Arm CW.mp4"
+ },
+ {
+  "id": "lm_gentle_spiral_4_arm_ccw",
+  "name": "Gentle Spiral 4-Arm CCW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_gentle_spiral_4_arm_ccw.png",
+  "file": "Spirals & Vortex/Gentle Spiral 4-Arm CCW.mp4"
+ },
+ {
+  "id": "lm_tight_spiral_4_arm_cw",
+  "name": "Tight Spiral 4-Arm CW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_tight_spiral_4_arm_cw.png",
+  "file": "Spirals & Vortex/Tight Spiral 4-Arm CW.mp4"
+ },
+ {
+  "id": "lm_tight_spiral_4_arm_ccw",
+  "name": "Tight Spiral 4-Arm CCW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_tight_spiral_4_arm_ccw.png",
+  "file": "Spirals & Vortex/Tight Spiral 4-Arm CCW.mp4"
+ },
+ {
+  "id": "lm_deep_spiral_4_arm_cw",
+  "name": "Deep Spiral 4-Arm CW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_deep_spiral_4_arm_cw.png",
+  "file": "Spirals & Vortex/Deep Spiral 4-Arm CW.mp4"
+ },
+ {
+  "id": "lm_deep_spiral_4_arm_ccw",
+  "name": "Deep Spiral 4-Arm CCW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_deep_spiral_4_arm_ccw.png",
+  "file": "Spirals & Vortex/Deep Spiral 4-Arm CCW.mp4"
+ },
+ {
+  "id": "lm_vortex_pull_4_arm",
+  "name": "Vortex Pull 4-Arm",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_vortex_pull_4_arm.png",
+  "file": "Spirals & Vortex/Vortex Pull 4-Arm.mp4"
+ },
+ {
+  "id": "lm_vortex_inverse_4_arm",
+  "name": "Vortex Inverse 4-Arm",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_vortex_inverse_4_arm.png",
+  "file": "Spirals & Vortex/Vortex Inverse 4-Arm.mp4"
+ },
+ {
+  "id": "lm_gentle_spiral_6_arm_cw",
+  "name": "Gentle Spiral 6-Arm CW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_gentle_spiral_6_arm_cw.png",
+  "file": "Spirals & Vortex/Gentle Spiral 6-Arm CW.mp4"
+ },
+ {
+  "id": "lm_gentle_spiral_6_arm_ccw",
+  "name": "Gentle Spiral 6-Arm CCW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_gentle_spiral_6_arm_ccw.png",
+  "file": "Spirals & Vortex/Gentle Spiral 6-Arm CCW.mp4"
+ },
+ {
+  "id": "lm_tight_spiral_6_arm_cw",
+  "name": "Tight Spiral 6-Arm CW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_tight_spiral_6_arm_cw.png",
+  "file": "Spirals & Vortex/Tight Spiral 6-Arm CW.mp4"
+ },
+ {
+  "id": "lm_tight_spiral_6_arm_ccw",
+  "name": "Tight Spiral 6-Arm CCW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_tight_spiral_6_arm_ccw.png",
+  "file": "Spirals & Vortex/Tight Spiral 6-Arm CCW.mp4"
+ },
+ {
+  "id": "lm_deep_spiral_6_arm_cw",
+  "name": "Deep Spiral 6-Arm CW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_deep_spiral_6_arm_cw.png",
+  "file": "Spirals & Vortex/Deep Spiral 6-Arm CW.mp4"
+ },
+ {
+  "id": "lm_deep_spiral_6_arm_ccw",
+  "name": "Deep Spiral 6-Arm CCW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_deep_spiral_6_arm_ccw.png",
+  "file": "Spirals & Vortex/Deep Spiral 6-Arm CCW.mp4"
+ },
+ {
+  "id": "lm_vortex_pull_6_arm",
+  "name": "Vortex Pull 6-Arm",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_vortex_pull_6_arm.png",
+  "file": "Spirals & Vortex/Vortex Pull 6-Arm.mp4"
+ },
+ {
+  "id": "lm_vortex_inverse_6_arm",
+  "name": "Vortex Inverse 6-Arm",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_vortex_inverse_6_arm.png",
+  "file": "Spirals & Vortex/Vortex Inverse 6-Arm.mp4"
+ },
+ {
+  "id": "lm_gentle_spiral_8_arm_cw",
+  "name": "Gentle Spiral 8-Arm CW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_gentle_spiral_8_arm_cw.png",
+  "file": "Spirals & Vortex/Gentle Spiral 8-Arm CW.mp4"
+ },
+ {
+  "id": "lm_gentle_spiral_8_arm_ccw",
+  "name": "Gentle Spiral 8-Arm CCW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_gentle_spiral_8_arm_ccw.png",
+  "file": "Spirals & Vortex/Gentle Spiral 8-Arm CCW.mp4"
+ },
+ {
+  "id": "lm_tight_spiral_8_arm_cw",
+  "name": "Tight Spiral 8-Arm CW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_tight_spiral_8_arm_cw.png",
+  "file": "Spirals & Vortex/Tight Spiral 8-Arm CW.mp4"
+ },
+ {
+  "id": "lm_tight_spiral_8_arm_ccw",
+  "name": "Tight Spiral 8-Arm CCW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_tight_spiral_8_arm_ccw.png",
+  "file": "Spirals & Vortex/Tight Spiral 8-Arm CCW.mp4"
+ },
+ {
+  "id": "lm_deep_spiral_8_arm_cw",
+  "name": "Deep Spiral 8-Arm CW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_deep_spiral_8_arm_cw.png",
+  "file": "Spirals & Vortex/Deep Spiral 8-Arm CW.mp4"
+ },
+ {
+  "id": "lm_deep_spiral_8_arm_ccw",
+  "name": "Deep Spiral 8-Arm CCW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_deep_spiral_8_arm_ccw.png",
+  "file": "Spirals & Vortex/Deep Spiral 8-Arm CCW.mp4"
+ },
+ {
+  "id": "lm_vortex_pull_8_arm",
+  "name": "Vortex Pull 8-Arm",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_vortex_pull_8_arm.png",
+  "file": "Spirals & Vortex/Vortex Pull 8-Arm.mp4"
+ },
+ {
+  "id": "lm_vortex_inverse_8_arm",
+  "name": "Vortex Inverse 8-Arm",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_vortex_inverse_8_arm.png",
+  "file": "Spirals & Vortex/Vortex Inverse 8-Arm.mp4"
+ },
+ {
+  "id": "lm_gentle_spiral_12_arm_cw",
+  "name": "Gentle Spiral 12-Arm CW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_gentle_spiral_12_arm_cw.png",
+  "file": "Spirals & Vortex/Gentle Spiral 12-Arm CW.mp4"
+ },
+ {
+  "id": "lm_gentle_spiral_12_arm_ccw",
+  "name": "Gentle Spiral 12-Arm CCW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_gentle_spiral_12_arm_ccw.png",
+  "file": "Spirals & Vortex/Gentle Spiral 12-Arm CCW.mp4"
+ },
+ {
+  "id": "lm_tight_spiral_12_arm_cw",
+  "name": "Tight Spiral 12-Arm CW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_tight_spiral_12_arm_cw.png",
+  "file": "Spirals & Vortex/Tight Spiral 12-Arm CW.mp4"
+ },
+ {
+  "id": "lm_tight_spiral_12_arm_ccw",
+  "name": "Tight Spiral 12-Arm CCW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_tight_spiral_12_arm_ccw.png",
+  "file": "Spirals & Vortex/Tight Spiral 12-Arm CCW.mp4"
+ },
+ {
+  "id": "lm_deep_spiral_12_arm_cw",
+  "name": "Deep Spiral 12-Arm CW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_deep_spiral_12_arm_cw.png",
+  "file": "Spirals & Vortex/Deep Spiral 12-Arm CW.mp4"
+ },
+ {
+  "id": "lm_deep_spiral_12_arm_ccw",
+  "name": "Deep Spiral 12-Arm CCW",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_deep_spiral_12_arm_ccw.png",
+  "file": "Spirals & Vortex/Deep Spiral 12-Arm CCW.mp4"
+ },
+ {
+  "id": "lm_vortex_pull_12_arm",
+  "name": "Vortex Pull 12-Arm",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_vortex_pull_12_arm.png",
+  "file": "Spirals & Vortex/Vortex Pull 12-Arm.mp4"
+ },
+ {
+  "id": "lm_vortex_inverse_12_arm",
+  "name": "Vortex Inverse 12-Arm",
+  "cat": "Spirals & Vortex",
+  "kind": "luma",
+  "arg": "lm_vortex_inverse_12_arm.png",
+  "file": "Spirals & Vortex/Vortex Inverse 12-Arm.mp4"
+ },
+ {
+  "id": "lm_venetian_3_down",
+  "name": "Venetian 3 Down",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_3_down.png",
+  "file": "Blinds & Curtains/Venetian 3 Down.mp4"
+ },
+ {
+  "id": "lm_venetian_3_up",
+  "name": "Venetian 3 Up",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_3_up.png",
+  "file": "Blinds & Curtains/Venetian 3 Up.mp4"
+ },
+ {
+  "id": "lm_venetian_3_right",
+  "name": "Venetian 3 Right",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_3_right.png",
+  "file": "Blinds & Curtains/Venetian 3 Right.mp4"
+ },
+ {
+  "id": "lm_venetian_3_left",
+  "name": "Venetian 3 Left",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_3_left.png",
+  "file": "Blinds & Curtains/Venetian 3 Left.mp4"
+ },
+ {
+  "id": "lm_centered_slats_3_h",
+  "name": "Centered Slats 3 H",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_centered_slats_3_h.png",
+  "file": "Blinds & Curtains/Centered Slats 3 H.mp4"
+ },
+ {
+  "id": "lm_centered_slats_3_v",
+  "name": "Centered Slats 3 V",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_centered_slats_3_v.png",
+  "file": "Blinds & Curtains/Centered Slats 3 V.mp4"
+ },
+ {
+  "id": "lm_diagonal_blinds_45_3",
+  "name": "Diagonal Blinds 45 (3)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_diagonal_blinds_45_3.png",
+  "file": "Blinds & Curtains/Diagonal Blinds 45 (3).mp4"
+ },
+ {
+  "id": "lm_diagonal_blinds_45_3_x",
+  "name": "Diagonal Blinds -45 (3)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_diagonal_blinds_45_3_x.png",
+  "file": "Blinds & Curtains/Diagonal Blinds -45 (3).mp4"
+ },
+ {
+  "id": "lm_cascade_bars_h_3",
+  "name": "Cascade Bars H (3)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_cascade_bars_h_3.png",
+  "file": "Blinds & Curtains/Cascade Bars H (3).mp4"
+ },
+ {
+  "id": "lm_cascade_bars_v_3",
+  "name": "Cascade Bars V (3)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_cascade_bars_v_3.png",
+  "file": "Blinds & Curtains/Cascade Bars V (3).mp4"
+ },
+ {
+  "id": "lm_venetian_4_down",
+  "name": "Venetian 4 Down",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_4_down.png",
+  "file": "Blinds & Curtains/Venetian 4 Down.mp4"
+ },
+ {
+  "id": "lm_venetian_4_up",
+  "name": "Venetian 4 Up",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_4_up.png",
+  "file": "Blinds & Curtains/Venetian 4 Up.mp4"
+ },
+ {
+  "id": "lm_venetian_4_right",
+  "name": "Venetian 4 Right",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_4_right.png",
+  "file": "Blinds & Curtains/Venetian 4 Right.mp4"
+ },
+ {
+  "id": "lm_venetian_4_left",
+  "name": "Venetian 4 Left",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_4_left.png",
+  "file": "Blinds & Curtains/Venetian 4 Left.mp4"
+ },
+ {
+  "id": "lm_centered_slats_4_h",
+  "name": "Centered Slats 4 H",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_centered_slats_4_h.png",
+  "file": "Blinds & Curtains/Centered Slats 4 H.mp4"
+ },
+ {
+  "id": "lm_centered_slats_4_v",
+  "name": "Centered Slats 4 V",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_centered_slats_4_v.png",
+  "file": "Blinds & Curtains/Centered Slats 4 V.mp4"
+ },
+ {
+  "id": "lm_diagonal_blinds_45_4",
+  "name": "Diagonal Blinds 45 (4)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_diagonal_blinds_45_4.png",
+  "file": "Blinds & Curtains/Diagonal Blinds 45 (4).mp4"
+ },
+ {
+  "id": "lm_diagonal_blinds_45_4_x",
+  "name": "Diagonal Blinds -45 (4)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_diagonal_blinds_45_4_x.png",
+  "file": "Blinds & Curtains/Diagonal Blinds -45 (4).mp4"
+ },
+ {
+  "id": "lm_cascade_bars_h_4",
+  "name": "Cascade Bars H (4)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_cascade_bars_h_4.png",
+  "file": "Blinds & Curtains/Cascade Bars H (4).mp4"
+ },
+ {
+  "id": "lm_cascade_bars_v_4",
+  "name": "Cascade Bars V (4)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_cascade_bars_v_4.png",
+  "file": "Blinds & Curtains/Cascade Bars V (4).mp4"
+ },
+ {
+  "id": "lm_venetian_5_down",
+  "name": "Venetian 5 Down",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_5_down.png",
+  "file": "Blinds & Curtains/Venetian 5 Down.mp4"
+ },
+ {
+  "id": "lm_venetian_5_up",
+  "name": "Venetian 5 Up",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_5_up.png",
+  "file": "Blinds & Curtains/Venetian 5 Up.mp4"
+ },
+ {
+  "id": "lm_venetian_5_right",
+  "name": "Venetian 5 Right",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_5_right.png",
+  "file": "Blinds & Curtains/Venetian 5 Right.mp4"
+ },
+ {
+  "id": "lm_venetian_5_left",
+  "name": "Venetian 5 Left",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_5_left.png",
+  "file": "Blinds & Curtains/Venetian 5 Left.mp4"
+ },
+ {
+  "id": "lm_centered_slats_5_h",
+  "name": "Centered Slats 5 H",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_centered_slats_5_h.png",
+  "file": "Blinds & Curtains/Centered Slats 5 H.mp4"
+ },
+ {
+  "id": "lm_centered_slats_5_v",
+  "name": "Centered Slats 5 V",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_centered_slats_5_v.png",
+  "file": "Blinds & Curtains/Centered Slats 5 V.mp4"
+ },
+ {
+  "id": "lm_diagonal_blinds_45_5",
+  "name": "Diagonal Blinds 45 (5)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_diagonal_blinds_45_5.png",
+  "file": "Blinds & Curtains/Diagonal Blinds 45 (5).mp4"
+ },
+ {
+  "id": "lm_diagonal_blinds_45_5_x",
+  "name": "Diagonal Blinds -45 (5)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_diagonal_blinds_45_5_x.png",
+  "file": "Blinds & Curtains/Diagonal Blinds -45 (5).mp4"
+ },
+ {
+  "id": "lm_cascade_bars_h_5",
+  "name": "Cascade Bars H (5)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_cascade_bars_h_5.png",
+  "file": "Blinds & Curtains/Cascade Bars H (5).mp4"
+ },
+ {
+  "id": "lm_cascade_bars_v_5",
+  "name": "Cascade Bars V (5)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_cascade_bars_v_5.png",
+  "file": "Blinds & Curtains/Cascade Bars V (5).mp4"
+ },
+ {
+  "id": "lm_venetian_6_down",
+  "name": "Venetian 6 Down",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_6_down.png",
+  "file": "Blinds & Curtains/Venetian 6 Down.mp4"
+ },
+ {
+  "id": "lm_venetian_6_up",
+  "name": "Venetian 6 Up",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_6_up.png",
+  "file": "Blinds & Curtains/Venetian 6 Up.mp4"
+ },
+ {
+  "id": "lm_venetian_6_right",
+  "name": "Venetian 6 Right",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_6_right.png",
+  "file": "Blinds & Curtains/Venetian 6 Right.mp4"
+ },
+ {
+  "id": "lm_venetian_6_left",
+  "name": "Venetian 6 Left",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_6_left.png",
+  "file": "Blinds & Curtains/Venetian 6 Left.mp4"
+ },
+ {
+  "id": "lm_centered_slats_6_h",
+  "name": "Centered Slats 6 H",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_centered_slats_6_h.png",
+  "file": "Blinds & Curtains/Centered Slats 6 H.mp4"
+ },
+ {
+  "id": "lm_centered_slats_6_v",
+  "name": "Centered Slats 6 V",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_centered_slats_6_v.png",
+  "file": "Blinds & Curtains/Centered Slats 6 V.mp4"
+ },
+ {
+  "id": "lm_diagonal_blinds_45_6",
+  "name": "Diagonal Blinds 45 (6)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_diagonal_blinds_45_6.png",
+  "file": "Blinds & Curtains/Diagonal Blinds 45 (6).mp4"
+ },
+ {
+  "id": "lm_diagonal_blinds_45_6_x",
+  "name": "Diagonal Blinds -45 (6)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_diagonal_blinds_45_6_x.png",
+  "file": "Blinds & Curtains/Diagonal Blinds -45 (6).mp4"
+ },
+ {
+  "id": "lm_cascade_bars_h_6",
+  "name": "Cascade Bars H (6)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_cascade_bars_h_6.png",
+  "file": "Blinds & Curtains/Cascade Bars H (6).mp4"
+ },
+ {
+  "id": "lm_cascade_bars_v_6",
+  "name": "Cascade Bars V (6)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_cascade_bars_v_6.png",
+  "file": "Blinds & Curtains/Cascade Bars V (6).mp4"
+ },
+ {
+  "id": "lm_venetian_8_down",
+  "name": "Venetian 8 Down",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_8_down.png",
+  "file": "Blinds & Curtains/Venetian 8 Down.mp4"
+ },
+ {
+  "id": "lm_venetian_8_up",
+  "name": "Venetian 8 Up",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_8_up.png",
+  "file": "Blinds & Curtains/Venetian 8 Up.mp4"
+ },
+ {
+  "id": "lm_venetian_8_right",
+  "name": "Venetian 8 Right",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_8_right.png",
+  "file": "Blinds & Curtains/Venetian 8 Right.mp4"
+ },
+ {
+  "id": "lm_venetian_8_left",
+  "name": "Venetian 8 Left",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_8_left.png",
+  "file": "Blinds & Curtains/Venetian 8 Left.mp4"
+ },
+ {
+  "id": "lm_centered_slats_8_h",
+  "name": "Centered Slats 8 H",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_centered_slats_8_h.png",
+  "file": "Blinds & Curtains/Centered Slats 8 H.mp4"
+ },
+ {
+  "id": "lm_centered_slats_8_v",
+  "name": "Centered Slats 8 V",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_centered_slats_8_v.png",
+  "file": "Blinds & Curtains/Centered Slats 8 V.mp4"
+ },
+ {
+  "id": "lm_diagonal_blinds_45_8",
+  "name": "Diagonal Blinds 45 (8)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_diagonal_blinds_45_8.png",
+  "file": "Blinds & Curtains/Diagonal Blinds 45 (8).mp4"
+ },
+ {
+  "id": "lm_diagonal_blinds_45_8_x",
+  "name": "Diagonal Blinds -45 (8)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_diagonal_blinds_45_8_x.png",
+  "file": "Blinds & Curtains/Diagonal Blinds -45 (8).mp4"
+ },
+ {
+  "id": "lm_cascade_bars_h_8",
+  "name": "Cascade Bars H (8)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_cascade_bars_h_8.png",
+  "file": "Blinds & Curtains/Cascade Bars H (8).mp4"
+ },
+ {
+  "id": "lm_cascade_bars_v_8",
+  "name": "Cascade Bars V (8)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_cascade_bars_v_8.png",
+  "file": "Blinds & Curtains/Cascade Bars V (8).mp4"
+ },
+ {
+  "id": "lm_venetian_10_right",
+  "name": "Venetian 10 Right",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_10_right.png",
+  "file": "Blinds & Curtains/Venetian 10 Right.mp4"
+ },
+ {
+  "id": "lm_venetian_10_left",
+  "name": "Venetian 10 Left",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_10_left.png",
+  "file": "Blinds & Curtains/Venetian 10 Left.mp4"
+ },
+ {
+  "id": "lm_centered_slats_10_h",
+  "name": "Centered Slats 10 H",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_centered_slats_10_h.png",
+  "file": "Blinds & Curtains/Centered Slats 10 H.mp4"
+ },
+ {
+  "id": "lm_centered_slats_10_v",
+  "name": "Centered Slats 10 V",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_centered_slats_10_v.png",
+  "file": "Blinds & Curtains/Centered Slats 10 V.mp4"
+ },
+ {
+  "id": "lm_diagonal_blinds_45_10",
+  "name": "Diagonal Blinds 45 (10)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_diagonal_blinds_45_10.png",
+  "file": "Blinds & Curtains/Diagonal Blinds 45 (10).mp4"
+ },
+ {
+  "id": "lm_diagonal_blinds_45_10_x",
+  "name": "Diagonal Blinds -45 (10)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_diagonal_blinds_45_10_x.png",
+  "file": "Blinds & Curtains/Diagonal Blinds -45 (10).mp4"
+ },
+ {
+  "id": "lm_cascade_bars_v_10",
+  "name": "Cascade Bars V (10)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_cascade_bars_v_10.png",
+  "file": "Blinds & Curtains/Cascade Bars V (10).mp4"
+ },
+ {
+  "id": "lm_venetian_12_down",
+  "name": "Venetian 12 Down",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_12_down.png",
+  "file": "Blinds & Curtains/Venetian 12 Down.mp4"
+ },
+ {
+  "id": "lm_venetian_12_up",
+  "name": "Venetian 12 Up",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_12_up.png",
+  "file": "Blinds & Curtains/Venetian 12 Up.mp4"
+ },
+ {
+  "id": "lm_venetian_12_right",
+  "name": "Venetian 12 Right",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_12_right.png",
+  "file": "Blinds & Curtains/Venetian 12 Right.mp4"
+ },
+ {
+  "id": "lm_venetian_12_left",
+  "name": "Venetian 12 Left",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_12_left.png",
+  "file": "Blinds & Curtains/Venetian 12 Left.mp4"
+ },
+ {
+  "id": "lm_centered_slats_12_h",
+  "name": "Centered Slats 12 H",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_centered_slats_12_h.png",
+  "file": "Blinds & Curtains/Centered Slats 12 H.mp4"
+ },
+ {
+  "id": "lm_centered_slats_12_v",
+  "name": "Centered Slats 12 V",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_centered_slats_12_v.png",
+  "file": "Blinds & Curtains/Centered Slats 12 V.mp4"
+ },
+ {
+  "id": "lm_diagonal_blinds_45_12",
+  "name": "Diagonal Blinds 45 (12)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_diagonal_blinds_45_12.png",
+  "file": "Blinds & Curtains/Diagonal Blinds 45 (12).mp4"
+ },
+ {
+  "id": "lm_diagonal_blinds_45_12_x",
+  "name": "Diagonal Blinds -45 (12)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_diagonal_blinds_45_12_x.png",
+  "file": "Blinds & Curtains/Diagonal Blinds -45 (12).mp4"
+ },
+ {
+  "id": "lm_cascade_bars_h_12",
+  "name": "Cascade Bars H (12)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_cascade_bars_h_12.png",
+  "file": "Blinds & Curtains/Cascade Bars H (12).mp4"
+ },
+ {
+  "id": "lm_cascade_bars_v_12",
+  "name": "Cascade Bars V (12)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_cascade_bars_v_12.png",
+  "file": "Blinds & Curtains/Cascade Bars V (12).mp4"
+ },
+ {
+  "id": "lm_venetian_16_down",
+  "name": "Venetian 16 Down",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_16_down.png",
+  "file": "Blinds & Curtains/Venetian 16 Down.mp4"
+ },
+ {
+  "id": "lm_venetian_16_up",
+  "name": "Venetian 16 Up",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_16_up.png",
+  "file": "Blinds & Curtains/Venetian 16 Up.mp4"
+ },
+ {
+  "id": "lm_venetian_16_right",
+  "name": "Venetian 16 Right",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_16_right.png",
+  "file": "Blinds & Curtains/Venetian 16 Right.mp4"
+ },
+ {
+  "id": "lm_venetian_16_left",
+  "name": "Venetian 16 Left",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_16_left.png",
+  "file": "Blinds & Curtains/Venetian 16 Left.mp4"
+ },
+ {
+  "id": "lm_centered_slats_16_h",
+  "name": "Centered Slats 16 H",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_centered_slats_16_h.png",
+  "file": "Blinds & Curtains/Centered Slats 16 H.mp4"
+ },
+ {
+  "id": "lm_centered_slats_16_v",
+  "name": "Centered Slats 16 V",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_centered_slats_16_v.png",
+  "file": "Blinds & Curtains/Centered Slats 16 V.mp4"
+ },
+ {
+  "id": "lm_diagonal_blinds_45_16",
+  "name": "Diagonal Blinds 45 (16)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_diagonal_blinds_45_16.png",
+  "file": "Blinds & Curtains/Diagonal Blinds 45 (16).mp4"
+ },
+ {
+  "id": "lm_diagonal_blinds_45_16_x",
+  "name": "Diagonal Blinds -45 (16)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_diagonal_blinds_45_16_x.png",
+  "file": "Blinds & Curtains/Diagonal Blinds -45 (16).mp4"
+ },
+ {
+  "id": "lm_cascade_bars_v_16",
+  "name": "Cascade Bars V (16)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_cascade_bars_v_16.png",
+  "file": "Blinds & Curtains/Cascade Bars V (16).mp4"
+ },
+ {
+  "id": "lm_venetian_20_down",
+  "name": "Venetian 20 Down",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_20_down.png",
+  "file": "Blinds & Curtains/Venetian 20 Down.mp4"
+ },
+ {
+  "id": "lm_venetian_20_up",
+  "name": "Venetian 20 Up",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_20_up.png",
+  "file": "Blinds & Curtains/Venetian 20 Up.mp4"
+ },
+ {
+  "id": "lm_venetian_20_right",
+  "name": "Venetian 20 Right",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_20_right.png",
+  "file": "Blinds & Curtains/Venetian 20 Right.mp4"
+ },
+ {
+  "id": "lm_venetian_20_left",
+  "name": "Venetian 20 Left",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_20_left.png",
+  "file": "Blinds & Curtains/Venetian 20 Left.mp4"
+ },
+ {
+  "id": "lm_centered_slats_20_v",
+  "name": "Centered Slats 20 V",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_centered_slats_20_v.png",
+  "file": "Blinds & Curtains/Centered Slats 20 V.mp4"
+ },
+ {
+  "id": "lm_diagonal_blinds_45_20",
+  "name": "Diagonal Blinds 45 (20)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_diagonal_blinds_45_20.png",
+  "file": "Blinds & Curtains/Diagonal Blinds 45 (20).mp4"
+ },
+ {
+  "id": "lm_diagonal_blinds_45_20_x",
+  "name": "Diagonal Blinds -45 (20)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_diagonal_blinds_45_20_x.png",
+  "file": "Blinds & Curtains/Diagonal Blinds -45 (20).mp4"
+ },
+ {
+  "id": "lm_cascade_bars_v_20",
+  "name": "Cascade Bars V (20)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_cascade_bars_v_20.png",
+  "file": "Blinds & Curtains/Cascade Bars V (20).mp4"
+ },
+ {
+  "id": "lm_venetian_24_down",
+  "name": "Venetian 24 Down",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_24_down.png",
+  "file": "Blinds & Curtains/Venetian 24 Down.mp4"
+ },
+ {
+  "id": "lm_venetian_24_up",
+  "name": "Venetian 24 Up",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_24_up.png",
+  "file": "Blinds & Curtains/Venetian 24 Up.mp4"
+ },
+ {
+  "id": "lm_venetian_24_right",
+  "name": "Venetian 24 Right",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_24_right.png",
+  "file": "Blinds & Curtains/Venetian 24 Right.mp4"
+ },
+ {
+  "id": "lm_venetian_24_left",
+  "name": "Venetian 24 Left",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_24_left.png",
+  "file": "Blinds & Curtains/Venetian 24 Left.mp4"
+ },
+ {
+  "id": "lm_centered_slats_24_v",
+  "name": "Centered Slats 24 V",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_centered_slats_24_v.png",
+  "file": "Blinds & Curtains/Centered Slats 24 V.mp4"
+ },
+ {
+  "id": "lm_diagonal_blinds_45_24",
+  "name": "Diagonal Blinds 45 (24)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_diagonal_blinds_45_24.png",
+  "file": "Blinds & Curtains/Diagonal Blinds 45 (24).mp4"
+ },
+ {
+  "id": "lm_diagonal_blinds_45_24_x",
+  "name": "Diagonal Blinds -45 (24)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_diagonal_blinds_45_24_x.png",
+  "file": "Blinds & Curtains/Diagonal Blinds -45 (24).mp4"
+ },
+ {
+  "id": "lm_cascade_bars_v_24",
+  "name": "Cascade Bars V (24)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_cascade_bars_v_24.png",
+  "file": "Blinds & Curtains/Cascade Bars V (24).mp4"
+ },
+ {
+  "id": "lm_venetian_32_down",
+  "name": "Venetian 32 Down",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_32_down.png",
+  "file": "Blinds & Curtains/Venetian 32 Down.mp4"
+ },
+ {
+  "id": "lm_venetian_32_up",
+  "name": "Venetian 32 Up",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_32_up.png",
+  "file": "Blinds & Curtains/Venetian 32 Up.mp4"
+ },
+ {
+  "id": "lm_venetian_32_right",
+  "name": "Venetian 32 Right",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_32_right.png",
+  "file": "Blinds & Curtains/Venetian 32 Right.mp4"
+ },
+ {
+  "id": "lm_venetian_32_left",
+  "name": "Venetian 32 Left",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_venetian_32_left.png",
+  "file": "Blinds & Curtains/Venetian 32 Left.mp4"
+ },
+ {
+  "id": "lm_centered_slats_32_h",
+  "name": "Centered Slats 32 H",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_centered_slats_32_h.png",
+  "file": "Blinds & Curtains/Centered Slats 32 H.mp4"
+ },
+ {
+  "id": "lm_diagonal_blinds_45_32",
+  "name": "Diagonal Blinds 45 (32)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_diagonal_blinds_45_32.png",
+  "file": "Blinds & Curtains/Diagonal Blinds 45 (32).mp4"
+ },
+ {
+  "id": "lm_diagonal_blinds_45_32_x",
+  "name": "Diagonal Blinds -45 (32)",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_diagonal_blinds_45_32_x.png",
+  "file": "Blinds & Curtains/Diagonal Blinds -45 (32).mp4"
+ },
+ {
+  "id": "lm_stage_curtain_pinch_soft",
+  "name": "Stage Curtain Pinch Soft",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_stage_curtain_pinch_soft.png",
+  "file": "Blinds & Curtains/Stage Curtain Pinch Soft.mp4"
+ },
+ {
+  "id": "lm_dual_split_sweep_h_soft",
+  "name": "Dual Split Sweep H Soft",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_dual_split_sweep_h_soft.png",
+  "file": "Blinds & Curtains/Dual Split Sweep H Soft.mp4"
+ },
+ {
+  "id": "lm_stage_curtain_pinch_dramatic",
+  "name": "Stage Curtain Pinch Dramatic",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_stage_curtain_pinch_dramatic.png",
+  "file": "Blinds & Curtains/Stage Curtain Pinch Dramatic.mp4"
+ },
+ {
+  "id": "lm_stage_curtain_drape_dramatic",
+  "name": "Stage Curtain Drape Dramatic",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_stage_curtain_drape_dramatic.png",
+  "file": "Blinds & Curtains/Stage Curtain Drape Dramatic.mp4"
+ },
+ {
+  "id": "lm_dual_split_sweep_h_dramatic",
+  "name": "Dual Split Sweep H Dramatic",
+  "cat": "Blinds & Curtains",
+  "kind": "luma",
+  "arg": "lm_dual_split_sweep_h_dramatic.png",
+  "file": "Blinds & Curtains/Dual Split Sweep H Dramatic.mp4"
+ },
+ {
+  "id": "lm_angle_sweep_30_deg",
+  "name": "Angle Sweep 30 deg",
+  "cat": "Wipes",
+  "kind": "luma",
+  "arg": "lm_angle_sweep_30_deg.png",
+  "file": "Wipes/Angle Sweep 30 deg.mp4"
+ },
+ {
+  "id": "lm_angle_sweep_75_deg",
+  "name": "Angle Sweep 75 deg",
+  "cat": "Wipes",
+  "kind": "luma",
+  "arg": "lm_angle_sweep_75_deg.png",
+  "file": "Wipes/Angle Sweep 75 deg.mp4"
+ },
+ {
+  "id": "lm_angle_sweep_105_deg",
+  "name": "Angle Sweep 105 deg",
+  "cat": "Wipes",
+  "kind": "luma",
+  "arg": "lm_angle_sweep_105_deg.png",
+  "file": "Wipes/Angle Sweep 105 deg.mp4"
+ },
+ {
+  "id": "lm_angle_sweep_150_deg",
+  "name": "Angle Sweep 150 deg",
+  "cat": "Wipes",
+  "kind": "luma",
+  "arg": "lm_angle_sweep_150_deg.png",
+  "file": "Wipes/Angle Sweep 150 deg.mp4"
+ },
+ {
+  "id": "lm_angle_sweep_210_deg",
+  "name": "Angle Sweep 210 deg",
+  "cat": "Wipes",
+  "kind": "luma",
+  "arg": "lm_angle_sweep_210_deg.png",
+  "file": "Wipes/Angle Sweep 210 deg.mp4"
+ },
+ {
+  "id": "lm_angle_sweep_255_deg",
+  "name": "Angle Sweep 255 deg",
+  "cat": "Wipes",
+  "kind": "luma",
+  "arg": "lm_angle_sweep_255_deg.png",
+  "file": "Wipes/Angle Sweep 255 deg.mp4"
+ },
+ {
+  "id": "lm_angle_sweep_285_deg",
+  "name": "Angle Sweep 285 deg",
+  "cat": "Wipes",
+  "kind": "luma",
+  "arg": "lm_angle_sweep_285_deg.png",
+  "file": "Wipes/Angle Sweep 285 deg.mp4"
+ },
+ {
+  "id": "lm_angle_sweep_330_deg",
+  "name": "Angle Sweep 330 deg",
+  "cat": "Wipes",
+  "kind": "luma",
+  "arg": "lm_angle_sweep_330_deg.png",
+  "file": "Wipes/Angle Sweep 330 deg.mp4"
+ },
+ {
+  "id": "lm_chevron_right_4",
+  "name": "Chevron Right (4)",
+  "cat": "Wipes",
+  "kind": "luma",
+  "arg": "lm_chevron_right_4.png",
+  "file": "Wipes/Chevron Right (4).mp4"
+ },
+ {
+  "id": "lm_chevron_left_4",
+  "name": "Chevron Left (4)",
+  "cat": "Wipes",
+  "kind": "luma",
+  "arg": "lm_chevron_left_4.png",
+  "file": "Wipes/Chevron Left (4).mp4"
+ },
+ {
+  "id": "lm_chevron_down_4",
+  "name": "Chevron Down (4)",
+  "cat": "Wipes",
+  "kind": "luma",
+  "arg": "lm_chevron_down_4.png",
+  "file": "Wipes/Chevron Down (4).mp4"
+ },
+ {
+  "id": "lm_chevron_up_4",
+  "name": "Chevron Up (4)",
+  "cat": "Wipes",
+  "kind": "luma",
+  "arg": "lm_chevron_up_4.png",
+  "file": "Wipes/Chevron Up (4).mp4"
+ },
+ {
+  "id": "lm_chevron_right_12",
+  "name": "Chevron Right (12)",
+  "cat": "Wipes",
+  "kind": "luma",
+  "arg": "lm_chevron_right_12.png",
+  "file": "Wipes/Chevron Right (12).mp4"
+ },
+ {
+  "id": "lm_chevron_left_12",
+  "name": "Chevron Left (12)",
+  "cat": "Wipes",
+  "kind": "luma",
+  "arg": "lm_chevron_left_12.png",
+  "file": "Wipes/Chevron Left (12).mp4"
+ },
+ {
+  "id": "lm_v_wedge_open_h_12",
+  "name": "V-Wedge Open H (12)",
+  "cat": "Wipes",
+  "kind": "luma",
+  "arg": "lm_v_wedge_open_h_12.png",
+  "file": "Wipes/V-Wedge Open H (12).mp4"
+ },
+ {
+  "id": "lm_v_wedge_open_v_12",
+  "name": "V-Wedge Open V (12)",
+  "cat": "Wipes",
+  "kind": "luma",
+  "arg": "lm_v_wedge_open_v_12.png",
+  "file": "Wipes/V-Wedge Open V (12).mp4"
+ },
+ {
+  "id": "lm_swing_door_h_quarter",
+  "name": "Swing Door H Quarter",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_swing_door_h_quarter.png",
+  "file": "Slides & Push/Swing Door H Quarter.mp4"
+ },
+ {
+  "id": "lm_swing_door_v_quarter",
+  "name": "Swing Door V Quarter",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_swing_door_v_quarter.png",
+  "file": "Slides & Push/Swing Door V Quarter.mp4"
+ },
+ {
+  "id": "lm_swing_door_h_third",
+  "name": "Swing Door H Third",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_swing_door_h_third.png",
+  "file": "Slides & Push/Swing Door H Third.mp4"
+ },
+ {
+  "id": "lm_swing_door_v_third",
+  "name": "Swing Door V Third",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_swing_door_v_third.png",
+  "file": "Slides & Push/Swing Door V Third.mp4"
+ },
+ {
+  "id": "lm_swing_door_h_split",
+  "name": "Swing Door H Split",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_swing_door_h_split.png",
+  "file": "Slides & Push/Swing Door H Split.mp4"
+ },
+ {
+  "id": "lm_swing_door_v_split",
+  "name": "Swing Door V Split",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_swing_door_v_split.png",
+  "file": "Slides & Push/Swing Door V Split.mp4"
+ },
+ {
+  "id": "lm_alternating_bands_h_2",
+  "name": "Alternating Bands H 2",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_bands_h_2.png",
+  "file": "Slides & Push/Alternating Bands H 2.mp4"
+ },
+ {
+  "id": "lm_alternating_bands_v_2",
+  "name": "Alternating Bands V 2",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_bands_v_2.png",
+  "file": "Slides & Push/Alternating Bands V 2.mp4"
+ },
+ {
+  "id": "lm_alternating_stripes_center_h_2",
+  "name": "Alternating Stripes Center H 2",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_stripes_center_h_2.png",
+  "file": "Slides & Push/Alternating Stripes Center H 2.mp4"
+ },
+ {
+  "id": "lm_alternating_stripes_center_v_2",
+  "name": "Alternating Stripes Center V 2",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_stripes_center_v_2.png",
+  "file": "Slides & Push/Alternating Stripes Center V 2.mp4"
+ },
+ {
+  "id": "lm_alternating_bands_h_3",
+  "name": "Alternating Bands H 3",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_bands_h_3.png",
+  "file": "Slides & Push/Alternating Bands H 3.mp4"
+ },
+ {
+  "id": "lm_alternating_bands_v_3",
+  "name": "Alternating Bands V 3",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_bands_v_3.png",
+  "file": "Slides & Push/Alternating Bands V 3.mp4"
+ },
+ {
+  "id": "lm_alternating_stripes_center_h_3",
+  "name": "Alternating Stripes Center H 3",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_stripes_center_h_3.png",
+  "file": "Slides & Push/Alternating Stripes Center H 3.mp4"
+ },
+ {
+  "id": "lm_alternating_stripes_center_v_3",
+  "name": "Alternating Stripes Center V 3",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_stripes_center_v_3.png",
+  "file": "Slides & Push/Alternating Stripes Center V 3.mp4"
+ },
+ {
+  "id": "lm_alternating_bands_h_4",
+  "name": "Alternating Bands H 4",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_bands_h_4.png",
+  "file": "Slides & Push/Alternating Bands H 4.mp4"
+ },
+ {
+  "id": "lm_alternating_bands_v_4",
+  "name": "Alternating Bands V 4",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_bands_v_4.png",
+  "file": "Slides & Push/Alternating Bands V 4.mp4"
+ },
+ {
+  "id": "lm_alternating_stripes_center_h_4",
+  "name": "Alternating Stripes Center H 4",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_stripes_center_h_4.png",
+  "file": "Slides & Push/Alternating Stripes Center H 4.mp4"
+ },
+ {
+  "id": "lm_alternating_stripes_center_v_4",
+  "name": "Alternating Stripes Center V 4",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_stripes_center_v_4.png",
+  "file": "Slides & Push/Alternating Stripes Center V 4.mp4"
+ },
+ {
+  "id": "lm_alternating_bands_h_5",
+  "name": "Alternating Bands H 5",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_bands_h_5.png",
+  "file": "Slides & Push/Alternating Bands H 5.mp4"
+ },
+ {
+  "id": "lm_alternating_bands_v_5",
+  "name": "Alternating Bands V 5",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_bands_v_5.png",
+  "file": "Slides & Push/Alternating Bands V 5.mp4"
+ },
+ {
+  "id": "lm_alternating_stripes_center_h_5",
+  "name": "Alternating Stripes Center H 5",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_stripes_center_h_5.png",
+  "file": "Slides & Push/Alternating Stripes Center H 5.mp4"
+ },
+ {
+  "id": "lm_alternating_stripes_center_v_5",
+  "name": "Alternating Stripes Center V 5",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_stripes_center_v_5.png",
+  "file": "Slides & Push/Alternating Stripes Center V 5.mp4"
+ },
+ {
+  "id": "lm_alternating_bands_h_6",
+  "name": "Alternating Bands H 6",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_bands_h_6.png",
+  "file": "Slides & Push/Alternating Bands H 6.mp4"
+ },
+ {
+  "id": "lm_alternating_bands_v_6",
+  "name": "Alternating Bands V 6",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_bands_v_6.png",
+  "file": "Slides & Push/Alternating Bands V 6.mp4"
+ },
+ {
+  "id": "lm_alternating_stripes_center_h_6",
+  "name": "Alternating Stripes Center H 6",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_stripes_center_h_6.png",
+  "file": "Slides & Push/Alternating Stripes Center H 6.mp4"
+ },
+ {
+  "id": "lm_alternating_stripes_center_v_6",
+  "name": "Alternating Stripes Center V 6",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_stripes_center_v_6.png",
+  "file": "Slides & Push/Alternating Stripes Center V 6.mp4"
+ },
+ {
+  "id": "lm_alternating_bands_h_8",
+  "name": "Alternating Bands H 8",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_bands_h_8.png",
+  "file": "Slides & Push/Alternating Bands H 8.mp4"
+ },
+ {
+  "id": "lm_alternating_bands_v_8",
+  "name": "Alternating Bands V 8",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_bands_v_8.png",
+  "file": "Slides & Push/Alternating Bands V 8.mp4"
+ },
+ {
+  "id": "lm_alternating_stripes_center_h_8",
+  "name": "Alternating Stripes Center H 8",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_stripes_center_h_8.png",
+  "file": "Slides & Push/Alternating Stripes Center H 8.mp4"
+ },
+ {
+  "id": "lm_alternating_stripes_center_v_8",
+  "name": "Alternating Stripes Center V 8",
+  "cat": "Slides & Push",
+  "kind": "luma",
+  "arg": "lm_alternating_stripes_center_v_8.png",
+  "file": "Slides & Push/Alternating Stripes Center V 8.mp4"
+ },
+ {
+  "id": "lm_sine_wave_d_2",
+  "name": "Sine Wave D (2)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_sine_wave_d_2.png",
+  "file": "Waves & Ripples/Sine Wave D (2).mp4"
+ },
+ {
+  "id": "lm_sine_wave_u_2",
+  "name": "Sine Wave U (2)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_sine_wave_u_2.png",
+  "file": "Waves & Ripples/Sine Wave U (2).mp4"
+ },
+ {
+  "id": "lm_standing_swell_2",
+  "name": "Standing Swell (2)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_standing_swell_2.png",
+  "file": "Waves & Ripples/Standing Swell (2).mp4"
+ },
+ {
+  "id": "lm_diagonal_wave_2",
+  "name": "Diagonal Wave (2)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_diagonal_wave_2.png",
+  "file": "Waves & Ripples/Diagonal Wave (2).mp4"
+ },
+ {
+  "id": "lm_standing_swell_3",
+  "name": "Standing Swell (3)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_standing_swell_3.png",
+  "file": "Waves & Ripples/Standing Swell (3).mp4"
+ },
+ {
+  "id": "lm_diagonal_wave_3",
+  "name": "Diagonal Wave (3)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_diagonal_wave_3.png",
+  "file": "Waves & Ripples/Diagonal Wave (3).mp4"
+ },
+ {
+  "id": "lm_sine_wave_r_4",
+  "name": "Sine Wave R (4)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_sine_wave_r_4.png",
+  "file": "Waves & Ripples/Sine Wave R (4).mp4"
+ },
+ {
+  "id": "lm_sine_wave_l_4",
+  "name": "Sine Wave L (4)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_sine_wave_l_4.png",
+  "file": "Waves & Ripples/Sine Wave L (4).mp4"
+ },
+ {
+  "id": "lm_sine_wave_d_4",
+  "name": "Sine Wave D (4)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_sine_wave_d_4.png",
+  "file": "Waves & Ripples/Sine Wave D (4).mp4"
+ },
+ {
+  "id": "lm_sine_wave_u_4",
+  "name": "Sine Wave U (4)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_sine_wave_u_4.png",
+  "file": "Waves & Ripples/Sine Wave U (4).mp4"
+ },
+ {
+  "id": "lm_standing_swell_4",
+  "name": "Standing Swell (4)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_standing_swell_4.png",
+  "file": "Waves & Ripples/Standing Swell (4).mp4"
+ },
+ {
+  "id": "lm_diagonal_wave_4",
+  "name": "Diagonal Wave (4)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_diagonal_wave_4.png",
+  "file": "Waves & Ripples/Diagonal Wave (4).mp4"
+ },
+ {
+  "id": "lm_ripple_bend_4",
+  "name": "Ripple Bend (4)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_ripple_bend_4.png",
+  "file": "Waves & Ripples/Ripple Bend (4).mp4"
+ },
+ {
+  "id": "lm_sine_wave_r_6",
+  "name": "Sine Wave R (6)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_sine_wave_r_6.png",
+  "file": "Waves & Ripples/Sine Wave R (6).mp4"
+ },
+ {
+  "id": "lm_sine_wave_l_6",
+  "name": "Sine Wave L (6)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_sine_wave_l_6.png",
+  "file": "Waves & Ripples/Sine Wave L (6).mp4"
+ },
+ {
+  "id": "lm_sine_wave_d_6",
+  "name": "Sine Wave D (6)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_sine_wave_d_6.png",
+  "file": "Waves & Ripples/Sine Wave D (6).mp4"
+ },
+ {
+  "id": "lm_sine_wave_u_6",
+  "name": "Sine Wave U (6)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_sine_wave_u_6.png",
+  "file": "Waves & Ripples/Sine Wave U (6).mp4"
+ },
+ {
+  "id": "lm_standing_swell_6",
+  "name": "Standing Swell (6)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_standing_swell_6.png",
+  "file": "Waves & Ripples/Standing Swell (6).mp4"
+ },
+ {
+  "id": "lm_sine_wave_r_8",
+  "name": "Sine Wave R (8)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_sine_wave_r_8.png",
+  "file": "Waves & Ripples/Sine Wave R (8).mp4"
+ },
+ {
+  "id": "lm_sine_wave_l_8",
+  "name": "Sine Wave L (8)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_sine_wave_l_8.png",
+  "file": "Waves & Ripples/Sine Wave L (8).mp4"
+ },
+ {
+  "id": "lm_sine_wave_d_8",
+  "name": "Sine Wave D (8)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_sine_wave_d_8.png",
+  "file": "Waves & Ripples/Sine Wave D (8).mp4"
+ },
+ {
+  "id": "lm_sine_wave_u_8",
+  "name": "Sine Wave U (8)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_sine_wave_u_8.png",
+  "file": "Waves & Ripples/Sine Wave U (8).mp4"
+ },
+ {
+  "id": "lm_standing_swell_8",
+  "name": "Standing Swell (8)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_standing_swell_8.png",
+  "file": "Waves & Ripples/Standing Swell (8).mp4"
+ },
+ {
+  "id": "lm_sine_wave_r_12",
+  "name": "Sine Wave R (12)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_sine_wave_r_12.png",
+  "file": "Waves & Ripples/Sine Wave R (12).mp4"
+ },
+ {
+  "id": "lm_sine_wave_l_12",
+  "name": "Sine Wave L (12)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_sine_wave_l_12.png",
+  "file": "Waves & Ripples/Sine Wave L (12).mp4"
+ },
+ {
+  "id": "lm_sine_wave_d_12",
+  "name": "Sine Wave D (12)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_sine_wave_d_12.png",
+  "file": "Waves & Ripples/Sine Wave D (12).mp4"
+ },
+ {
+  "id": "lm_sine_wave_u_12",
+  "name": "Sine Wave U (12)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_sine_wave_u_12.png",
+  "file": "Waves & Ripples/Sine Wave U (12).mp4"
+ },
+ {
+  "id": "lm_standing_swell_12",
+  "name": "Standing Swell (12)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_standing_swell_12.png",
+  "file": "Waves & Ripples/Standing Swell (12).mp4"
+ },
+ {
+  "id": "lm_sine_wave_d_16",
+  "name": "Sine Wave D (16)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_sine_wave_d_16.png",
+  "file": "Waves & Ripples/Sine Wave D (16).mp4"
+ },
+ {
+  "id": "lm_sine_wave_u_16",
+  "name": "Sine Wave U (16)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_sine_wave_u_16.png",
+  "file": "Waves & Ripples/Sine Wave U (16).mp4"
+ },
+ {
+  "id": "lm_standing_swell_16",
+  "name": "Standing Swell (16)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_standing_swell_16.png",
+  "file": "Waves & Ripples/Standing Swell (16).mp4"
+ },
+ {
+  "id": "lm_sine_wave_d_20",
+  "name": "Sine Wave D (20)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_sine_wave_d_20.png",
+  "file": "Waves & Ripples/Sine Wave D (20).mp4"
+ },
+ {
+  "id": "lm_sine_wave_u_20",
+  "name": "Sine Wave U (20)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_sine_wave_u_20.png",
+  "file": "Waves & Ripples/Sine Wave U (20).mp4"
+ },
+ {
+  "id": "lm_standing_swell_20",
+  "name": "Standing Swell (20)",
+  "cat": "Waves & Ripples",
+  "kind": "luma",
+  "arg": "lm_standing_swell_20.png",
+  "file": "Waves & Ripples/Standing Swell (20).mp4"
+ },
+ {
+  "id": "lm_polka_dots_sweep_3x",
+  "name": "Polka Dots Sweep 3x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_dots_sweep_3x.png",
+  "file": "Boxes & Checkerboards/Polka Dots Sweep 3x.mp4"
+ },
+ {
+  "id": "lm_polka_dots_reverse_3x",
+  "name": "Polka Dots Reverse 3x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_dots_reverse_3x.png",
+  "file": "Boxes & Checkerboards/Polka Dots Reverse 3x.mp4"
+ },
+ {
+  "id": "lm_polka_center_burst_3x",
+  "name": "Polka Center Burst 3x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_center_burst_3x.png",
+  "file": "Boxes & Checkerboards/Polka Center Burst 3x.mp4"
+ },
+ {
+  "id": "lm_polka_iris_collapse_3x",
+  "name": "Polka Iris Collapse 3x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_iris_collapse_3x.png",
+  "file": "Boxes & Checkerboards/Polka Iris Collapse 3x.mp4"
+ },
+ {
+  "id": "lm_checker_sweep_h_3x",
+  "name": "Checker Sweep H 3x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_sweep_h_3x.png",
+  "file": "Boxes & Checkerboards/Checker Sweep H 3x.mp4"
+ },
+ {
+  "id": "lm_checker_sweep_v_3x",
+  "name": "Checker Sweep V 3x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_sweep_v_3x.png",
+  "file": "Boxes & Checkerboards/Checker Sweep V 3x.mp4"
+ },
+ {
+  "id": "lm_checker_bloom_3x",
+  "name": "Checker Bloom 3x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_bloom_3x.png",
+  "file": "Boxes & Checkerboards/Checker Bloom 3x.mp4"
+ },
+ {
+  "id": "lm_brick_stagger_3x",
+  "name": "Brick Stagger 3x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_brick_stagger_3x.png",
+  "file": "Boxes & Checkerboards/Brick Stagger 3x.mp4"
+ },
+ {
+  "id": "lm_polka_dots_sweep_4x",
+  "name": "Polka Dots Sweep 4x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_dots_sweep_4x.png",
+  "file": "Boxes & Checkerboards/Polka Dots Sweep 4x.mp4"
+ },
+ {
+  "id": "lm_polka_dots_reverse_4x",
+  "name": "Polka Dots Reverse 4x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_dots_reverse_4x.png",
+  "file": "Boxes & Checkerboards/Polka Dots Reverse 4x.mp4"
+ },
+ {
+  "id": "lm_polka_center_burst_4x",
+  "name": "Polka Center Burst 4x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_center_burst_4x.png",
+  "file": "Boxes & Checkerboards/Polka Center Burst 4x.mp4"
+ },
+ {
+  "id": "lm_polka_iris_collapse_4x",
+  "name": "Polka Iris Collapse 4x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_iris_collapse_4x.png",
+  "file": "Boxes & Checkerboards/Polka Iris Collapse 4x.mp4"
+ },
+ {
+  "id": "lm_checker_sweep_h_4x",
+  "name": "Checker Sweep H 4x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_sweep_h_4x.png",
+  "file": "Boxes & Checkerboards/Checker Sweep H 4x.mp4"
+ },
+ {
+  "id": "lm_checker_sweep_v_4x",
+  "name": "Checker Sweep V 4x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_sweep_v_4x.png",
+  "file": "Boxes & Checkerboards/Checker Sweep V 4x.mp4"
+ },
+ {
+  "id": "lm_checker_bloom_4x",
+  "name": "Checker Bloom 4x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_bloom_4x.png",
+  "file": "Boxes & Checkerboards/Checker Bloom 4x.mp4"
+ },
+ {
+  "id": "lm_brick_stagger_4x",
+  "name": "Brick Stagger 4x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_brick_stagger_4x.png",
+  "file": "Boxes & Checkerboards/Brick Stagger 4x.mp4"
+ },
+ {
+  "id": "lm_polka_dots_sweep_5x",
+  "name": "Polka Dots Sweep 5x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_dots_sweep_5x.png",
+  "file": "Boxes & Checkerboards/Polka Dots Sweep 5x.mp4"
+ },
+ {
+  "id": "lm_polka_dots_reverse_5x",
+  "name": "Polka Dots Reverse 5x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_dots_reverse_5x.png",
+  "file": "Boxes & Checkerboards/Polka Dots Reverse 5x.mp4"
+ },
+ {
+  "id": "lm_polka_center_burst_5x",
+  "name": "Polka Center Burst 5x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_center_burst_5x.png",
+  "file": "Boxes & Checkerboards/Polka Center Burst 5x.mp4"
+ },
+ {
+  "id": "lm_polka_iris_collapse_5x",
+  "name": "Polka Iris Collapse 5x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_iris_collapse_5x.png",
+  "file": "Boxes & Checkerboards/Polka Iris Collapse 5x.mp4"
+ },
+ {
+  "id": "lm_checker_sweep_h_5x",
+  "name": "Checker Sweep H 5x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_sweep_h_5x.png",
+  "file": "Boxes & Checkerboards/Checker Sweep H 5x.mp4"
+ },
+ {
+  "id": "lm_checker_sweep_v_5x",
+  "name": "Checker Sweep V 5x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_sweep_v_5x.png",
+  "file": "Boxes & Checkerboards/Checker Sweep V 5x.mp4"
+ },
+ {
+  "id": "lm_checker_bloom_5x",
+  "name": "Checker Bloom 5x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_bloom_5x.png",
+  "file": "Boxes & Checkerboards/Checker Bloom 5x.mp4"
+ },
+ {
+  "id": "lm_brick_stagger_5x",
+  "name": "Brick Stagger 5x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_brick_stagger_5x.png",
+  "file": "Boxes & Checkerboards/Brick Stagger 5x.mp4"
+ },
+ {
+  "id": "lm_polka_dots_sweep_6x",
+  "name": "Polka Dots Sweep 6x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_dots_sweep_6x.png",
+  "file": "Boxes & Checkerboards/Polka Dots Sweep 6x.mp4"
+ },
+ {
+  "id": "lm_polka_dots_reverse_6x",
+  "name": "Polka Dots Reverse 6x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_dots_reverse_6x.png",
+  "file": "Boxes & Checkerboards/Polka Dots Reverse 6x.mp4"
+ },
+ {
+  "id": "lm_polka_center_burst_6x",
+  "name": "Polka Center Burst 6x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_center_burst_6x.png",
+  "file": "Boxes & Checkerboards/Polka Center Burst 6x.mp4"
+ },
+ {
+  "id": "lm_polka_iris_collapse_6x",
+  "name": "Polka Iris Collapse 6x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_iris_collapse_6x.png",
+  "file": "Boxes & Checkerboards/Polka Iris Collapse 6x.mp4"
+ },
+ {
+  "id": "lm_checker_sweep_h_6x",
+  "name": "Checker Sweep H 6x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_sweep_h_6x.png",
+  "file": "Boxes & Checkerboards/Checker Sweep H 6x.mp4"
+ },
+ {
+  "id": "lm_checker_sweep_v_6x",
+  "name": "Checker Sweep V 6x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_sweep_v_6x.png",
+  "file": "Boxes & Checkerboards/Checker Sweep V 6x.mp4"
+ },
+ {
+  "id": "lm_checker_bloom_6x",
+  "name": "Checker Bloom 6x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_bloom_6x.png",
+  "file": "Boxes & Checkerboards/Checker Bloom 6x.mp4"
+ },
+ {
+  "id": "lm_brick_stagger_6x",
+  "name": "Brick Stagger 6x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_brick_stagger_6x.png",
+  "file": "Boxes & Checkerboards/Brick Stagger 6x.mp4"
+ },
+ {
+  "id": "lm_polka_dots_sweep_8x",
+  "name": "Polka Dots Sweep 8x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_dots_sweep_8x.png",
+  "file": "Boxes & Checkerboards/Polka Dots Sweep 8x.mp4"
+ },
+ {
+  "id": "lm_polka_dots_reverse_8x",
+  "name": "Polka Dots Reverse 8x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_dots_reverse_8x.png",
+  "file": "Boxes & Checkerboards/Polka Dots Reverse 8x.mp4"
+ },
+ {
+  "id": "lm_polka_center_burst_8x",
+  "name": "Polka Center Burst 8x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_center_burst_8x.png",
+  "file": "Boxes & Checkerboards/Polka Center Burst 8x.mp4"
+ },
+ {
+  "id": "lm_polka_iris_collapse_8x",
+  "name": "Polka Iris Collapse 8x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_iris_collapse_8x.png",
+  "file": "Boxes & Checkerboards/Polka Iris Collapse 8x.mp4"
+ },
+ {
+  "id": "lm_checker_sweep_h_8x",
+  "name": "Checker Sweep H 8x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_sweep_h_8x.png",
+  "file": "Boxes & Checkerboards/Checker Sweep H 8x.mp4"
+ },
+ {
+  "id": "lm_checker_sweep_v_8x",
+  "name": "Checker Sweep V 8x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_sweep_v_8x.png",
+  "file": "Boxes & Checkerboards/Checker Sweep V 8x.mp4"
+ },
+ {
+  "id": "lm_checker_bloom_8x",
+  "name": "Checker Bloom 8x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_bloom_8x.png",
+  "file": "Boxes & Checkerboards/Checker Bloom 8x.mp4"
+ },
+ {
+  "id": "lm_brick_stagger_8x",
+  "name": "Brick Stagger 8x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_brick_stagger_8x.png",
+  "file": "Boxes & Checkerboards/Brick Stagger 8x.mp4"
+ },
+ {
+  "id": "lm_polka_dots_sweep_10x",
+  "name": "Polka Dots Sweep 10x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_dots_sweep_10x.png",
+  "file": "Boxes & Checkerboards/Polka Dots Sweep 10x.mp4"
+ },
+ {
+  "id": "lm_polka_dots_reverse_10x",
+  "name": "Polka Dots Reverse 10x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_dots_reverse_10x.png",
+  "file": "Boxes & Checkerboards/Polka Dots Reverse 10x.mp4"
+ },
+ {
+  "id": "lm_polka_center_burst_10x",
+  "name": "Polka Center Burst 10x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_center_burst_10x.png",
+  "file": "Boxes & Checkerboards/Polka Center Burst 10x.mp4"
+ },
+ {
+  "id": "lm_polka_iris_collapse_10x",
+  "name": "Polka Iris Collapse 10x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_iris_collapse_10x.png",
+  "file": "Boxes & Checkerboards/Polka Iris Collapse 10x.mp4"
+ },
+ {
+  "id": "lm_checker_sweep_h_10x",
+  "name": "Checker Sweep H 10x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_sweep_h_10x.png",
+  "file": "Boxes & Checkerboards/Checker Sweep H 10x.mp4"
+ },
+ {
+  "id": "lm_checker_sweep_v_10x",
+  "name": "Checker Sweep V 10x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_sweep_v_10x.png",
+  "file": "Boxes & Checkerboards/Checker Sweep V 10x.mp4"
+ },
+ {
+  "id": "lm_checker_bloom_10x",
+  "name": "Checker Bloom 10x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_bloom_10x.png",
+  "file": "Boxes & Checkerboards/Checker Bloom 10x.mp4"
+ },
+ {
+  "id": "lm_brick_stagger_10x",
+  "name": "Brick Stagger 10x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_brick_stagger_10x.png",
+  "file": "Boxes & Checkerboards/Brick Stagger 10x.mp4"
+ },
+ {
+  "id": "lm_polka_dots_sweep_12x",
+  "name": "Polka Dots Sweep 12x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_dots_sweep_12x.png",
+  "file": "Boxes & Checkerboards/Polka Dots Sweep 12x.mp4"
+ },
+ {
+  "id": "lm_polka_dots_reverse_12x",
+  "name": "Polka Dots Reverse 12x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_dots_reverse_12x.png",
+  "file": "Boxes & Checkerboards/Polka Dots Reverse 12x.mp4"
+ },
+ {
+  "id": "lm_polka_center_burst_12x",
+  "name": "Polka Center Burst 12x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_center_burst_12x.png",
+  "file": "Boxes & Checkerboards/Polka Center Burst 12x.mp4"
+ },
+ {
+  "id": "lm_polka_iris_collapse_12x",
+  "name": "Polka Iris Collapse 12x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_polka_iris_collapse_12x.png",
+  "file": "Boxes & Checkerboards/Polka Iris Collapse 12x.mp4"
+ },
+ {
+  "id": "lm_checker_sweep_h_12x",
+  "name": "Checker Sweep H 12x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_sweep_h_12x.png",
+  "file": "Boxes & Checkerboards/Checker Sweep H 12x.mp4"
+ },
+ {
+  "id": "lm_checker_sweep_v_12x",
+  "name": "Checker Sweep V 12x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_sweep_v_12x.png",
+  "file": "Boxes & Checkerboards/Checker Sweep V 12x.mp4"
+ },
+ {
+  "id": "lm_checker_bloom_12x",
+  "name": "Checker Bloom 12x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_bloom_12x.png",
+  "file": "Boxes & Checkerboards/Checker Bloom 12x.mp4"
+ },
+ {
+  "id": "lm_brick_stagger_12x",
+  "name": "Brick Stagger 12x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_brick_stagger_12x.png",
+  "file": "Boxes & Checkerboards/Brick Stagger 12x.mp4"
+ },
+ {
+  "id": "lm_checker_sweep_h_16x",
+  "name": "Checker Sweep H 16x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_sweep_h_16x.png",
+  "file": "Boxes & Checkerboards/Checker Sweep H 16x.mp4"
+ },
+ {
+  "id": "lm_checker_sweep_v_16x",
+  "name": "Checker Sweep V 16x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_sweep_v_16x.png",
+  "file": "Boxes & Checkerboards/Checker Sweep V 16x.mp4"
+ },
+ {
+  "id": "lm_checker_bloom_16x",
+  "name": "Checker Bloom 16x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_bloom_16x.png",
+  "file": "Boxes & Checkerboards/Checker Bloom 16x.mp4"
+ },
+ {
+  "id": "lm_checker_sweep_h_20x",
+  "name": "Checker Sweep H 20x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_sweep_h_20x.png",
+  "file": "Boxes & Checkerboards/Checker Sweep H 20x.mp4"
+ },
+ {
+  "id": "lm_checker_sweep_v_20x",
+  "name": "Checker Sweep V 20x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_sweep_v_20x.png",
+  "file": "Boxes & Checkerboards/Checker Sweep V 20x.mp4"
+ },
+ {
+  "id": "lm_checker_bloom_20x",
+  "name": "Checker Bloom 20x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_bloom_20x.png",
+  "file": "Boxes & Checkerboards/Checker Bloom 20x.mp4"
+ },
+ {
+  "id": "lm_checker_sweep_h_24x",
+  "name": "Checker Sweep H 24x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_sweep_h_24x.png",
+  "file": "Boxes & Checkerboards/Checker Sweep H 24x.mp4"
+ },
+ {
+  "id": "lm_checker_sweep_v_24x",
+  "name": "Checker Sweep V 24x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_sweep_v_24x.png",
+  "file": "Boxes & Checkerboards/Checker Sweep V 24x.mp4"
+ },
+ {
+  "id": "lm_checker_bloom_24x",
+  "name": "Checker Bloom 24x",
+  "cat": "Boxes & Checkerboards",
+  "kind": "luma",
+  "arg": "lm_checker_bloom_24x.png",
+  "file": "Boxes & Checkerboards/Checker Bloom 24x.mp4"
+ },
+ {
+  "id": "lm_sunburst_rays_2_beam",
+  "name": "Sunburst Rays 2-Beam",
+  "cat": "Light & Optical",
+  "kind": "luma",
+  "arg": "lm_sunburst_rays_2_beam.png",
+  "file": "Light & Optical/Sunburst Rays 2-Beam.mp4"
+ },
+ {
+  "id": "lm_prism_diagonal_flare_2x",
+  "name": "Prism Diagonal Flare 2x",
+  "cat": "Light & Optical",
+  "kind": "luma",
+  "arg": "lm_prism_diagonal_flare_2x.png",
+  "file": "Light & Optical/Prism Diagonal Flare 2x.mp4"
+ },
+ {
+  "id": "lm_sunburst_rays_3_beam",
+  "name": "Sunburst Rays 3-Beam",
+  "cat": "Light & Optical",
+  "kind": "luma",
+  "arg": "lm_sunburst_rays_3_beam.png",
+  "file": "Light & Optical/Sunburst Rays 3-Beam.mp4"
+ },
+ {
+  "id": "lm_prism_diagonal_flare_3x",
+  "name": "Prism Diagonal Flare 3x",
+  "cat": "Light & Optical",
+  "kind": "luma",
+  "arg": "lm_prism_diagonal_flare_3x.png",
+  "file": "Light & Optical/Prism Diagonal Flare 3x.mp4"
+ },
+ {
+  "id": "lm_sunburst_rays_4_beam",
+  "name": "Sunburst Rays 4-Beam",
+  "cat": "Light & Optical",
+  "kind": "luma",
+  "arg": "lm_sunburst_rays_4_beam.png",
+  "file": "Light & Optical/Sunburst Rays 4-Beam.mp4"
+ },
+ {
+  "id": "lm_prism_diagonal_flare_4x",
+  "name": "Prism Diagonal Flare 4x",
+  "cat": "Light & Optical",
+  "kind": "luma",
+  "arg": "lm_prism_diagonal_flare_4x.png",
+  "file": "Light & Optical/Prism Diagonal Flare 4x.mp4"
+ },
+ {
+  "id": "lm_sunburst_rays_6_beam",
+  "name": "Sunburst Rays 6-Beam",
+  "cat": "Light & Optical",
+  "kind": "luma",
+  "arg": "lm_sunburst_rays_6_beam.png",
+  "file": "Light & Optical/Sunburst Rays 6-Beam.mp4"
+ },
+ {
+  "id": "lm_prism_diagonal_flare_6x",
+  "name": "Prism Diagonal Flare 6x",
+  "cat": "Light & Optical",
+  "kind": "luma",
+  "arg": "lm_prism_diagonal_flare_6x.png",
+  "file": "Light & Optical/Prism Diagonal Flare 6x.mp4"
+ },
+ {
+  "id": "lm_sunburst_rays_8_beam",
+  "name": "Sunburst Rays 8-Beam",
+  "cat": "Light & Optical",
+  "kind": "luma",
+  "arg": "lm_sunburst_rays_8_beam.png",
+  "file": "Light & Optical/Sunburst Rays 8-Beam.mp4"
+ },
+ {
+  "id": "lm_prism_diagonal_flare_8x",
+  "name": "Prism Diagonal Flare 8x",
+  "cat": "Light & Optical",
+  "kind": "luma",
+  "arg": "lm_prism_diagonal_flare_8x.png",
+  "file": "Light & Optical/Prism Diagonal Flare 8x.mp4"
+ },
+ {
+  "id": "lm_sunburst_rays_12_beam",
+  "name": "Sunburst Rays 12-Beam",
+  "cat": "Light & Optical",
+  "kind": "luma",
+  "arg": "lm_sunburst_rays_12_beam.png",
+  "file": "Light & Optical/Sunburst Rays 12-Beam.mp4"
+ },
+ {
+  "id": "lm_prism_diagonal_flare_12x",
+  "name": "Prism Diagonal Flare 12x",
+  "cat": "Light & Optical",
+  "kind": "luma",
+  "arg": "lm_prism_diagonal_flare_12x.png",
+  "file": "Light & Optical/Prism Diagonal Flare 12x.mp4"
+ },
+ {
+  "id": "lm_organic_light_burn_left_to_right",
+  "name": "Organic Light Burn Left-to-Right",
+  "cat": "Light & Optical",
+  "kind": "luma",
+  "arg": "lm_organic_light_burn_left_to_right.png",
+  "file": "Light & Optical/Organic Light Burn Left-to-Right.mp4"
+ },
+ {
+  "id": "lm_organic_light_burn_right_to_left",
+  "name": "Organic Light Burn Right-to-Left",
+  "cat": "Light & Optical",
+  "kind": "luma",
+  "arg": "lm_organic_light_burn_right_to_left.png",
+  "file": "Light & Optical/Organic Light Burn Right-to-Left.mp4"
+ },
+ {
+  "id": "lm_organic_light_burn_top_to_bottom",
+  "name": "Organic Light Burn Top-to-Bottom",
+  "cat": "Light & Optical",
+  "kind": "luma",
+  "arg": "lm_organic_light_burn_top_to_bottom.png",
+  "file": "Light & Optical/Organic Light Burn Top-to-Bottom.mp4"
+ },
+ {
+  "id": "lm_organic_light_burn_bottom_to_top",
+  "name": "Organic Light Burn Bottom-to-Top",
+  "cat": "Light & Optical",
+  "kind": "luma",
+  "arg": "lm_organic_light_burn_bottom_to_top.png",
+  "file": "Light & Optical/Organic Light Burn Bottom-to-Top.mp4"
+ },
+ {
+  "id": "lm_center_corona_glow",
+  "name": "Center Corona Glow",
+  "cat": "Light & Optical",
+  "kind": "luma",
+  "arg": "lm_center_corona_glow.png",
+  "file": "Light & Optical/Center Corona Glow.mp4"
+ },
+ {
+  "id": "lm_edge_halo_burn",
+  "name": "Edge Halo Burn",
+  "cat": "Light & Optical",
+  "kind": "luma",
+  "arg": "lm_edge_halo_burn.png",
+  "file": "Light & Optical/Edge Halo Burn.mp4"
+ },
+ {
+  "id": "lm_twin_flare_beams",
+  "name": "Twin Flare Beams",
+  "cat": "Light & Optical",
+  "kind": "luma",
+  "arg": "lm_twin_flare_beams.png",
+  "file": "Light & Optical/Twin Flare Beams.mp4"
+ },
+ {
+  "id": "lm_data_rain_down_1",
+  "name": "Data Rain Down #1",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_data_rain_down_1.png",
+  "file": "Glitch & Digital/Data Rain Down #1.mp4"
+ },
+ {
+  "id": "lm_scanline_tear_1",
+  "name": "Scanline Tear #1",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_scanline_tear_1.png",
+  "file": "Glitch & Digital/Scanline Tear #1.mp4"
+ },
+ {
+  "id": "lm_digital_block_decode_1",
+  "name": "Digital Block Decode #1",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_digital_block_decode_1.png",
+  "file": "Glitch & Digital/Digital Block Decode #1.mp4"
+ },
+ {
+  "id": "lm_cyber_block_dissolve_1",
+  "name": "Cyber Block Dissolve #1",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_cyber_block_dissolve_1.png",
+  "file": "Glitch & Digital/Cyber Block Dissolve #1.mp4"
+ },
+ {
+  "id": "lm_data_rain_down_2",
+  "name": "Data Rain Down #2",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_data_rain_down_2.png",
+  "file": "Glitch & Digital/Data Rain Down #2.mp4"
+ },
+ {
+  "id": "lm_scanline_tear_2",
+  "name": "Scanline Tear #2",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_scanline_tear_2.png",
+  "file": "Glitch & Digital/Scanline Tear #2.mp4"
+ },
+ {
+  "id": "lm_digital_block_decode_2",
+  "name": "Digital Block Decode #2",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_digital_block_decode_2.png",
+  "file": "Glitch & Digital/Digital Block Decode #2.mp4"
+ },
+ {
+  "id": "lm_cyber_block_dissolve_2",
+  "name": "Cyber Block Dissolve #2",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_cyber_block_dissolve_2.png",
+  "file": "Glitch & Digital/Cyber Block Dissolve #2.mp4"
+ },
+ {
+  "id": "lm_data_rain_down_3",
+  "name": "Data Rain Down #3",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_data_rain_down_3.png",
+  "file": "Glitch & Digital/Data Rain Down #3.mp4"
+ },
+ {
+  "id": "lm_scanline_tear_3",
+  "name": "Scanline Tear #3",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_scanline_tear_3.png",
+  "file": "Glitch & Digital/Scanline Tear #3.mp4"
+ },
+ {
+  "id": "lm_digital_block_decode_3",
+  "name": "Digital Block Decode #3",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_digital_block_decode_3.png",
+  "file": "Glitch & Digital/Digital Block Decode #3.mp4"
+ },
+ {
+  "id": "lm_cyber_block_dissolve_3",
+  "name": "Cyber Block Dissolve #3",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_cyber_block_dissolve_3.png",
+  "file": "Glitch & Digital/Cyber Block Dissolve #3.mp4"
+ },
+ {
+  "id": "lm_data_rain_down_4",
+  "name": "Data Rain Down #4",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_data_rain_down_4.png",
+  "file": "Glitch & Digital/Data Rain Down #4.mp4"
+ },
+ {
+  "id": "lm_scanline_tear_4",
+  "name": "Scanline Tear #4",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_scanline_tear_4.png",
+  "file": "Glitch & Digital/Scanline Tear #4.mp4"
+ },
+ {
+  "id": "lm_digital_block_decode_4",
+  "name": "Digital Block Decode #4",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_digital_block_decode_4.png",
+  "file": "Glitch & Digital/Digital Block Decode #4.mp4"
+ },
+ {
+  "id": "lm_cyber_block_dissolve_4",
+  "name": "Cyber Block Dissolve #4",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_cyber_block_dissolve_4.png",
+  "file": "Glitch & Digital/Cyber Block Dissolve #4.mp4"
+ },
+ {
+  "id": "lm_data_rain_down_5",
+  "name": "Data Rain Down #5",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_data_rain_down_5.png",
+  "file": "Glitch & Digital/Data Rain Down #5.mp4"
+ },
+ {
+  "id": "lm_scanline_tear_5",
+  "name": "Scanline Tear #5",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_scanline_tear_5.png",
+  "file": "Glitch & Digital/Scanline Tear #5.mp4"
+ },
+ {
+  "id": "lm_digital_block_decode_5",
+  "name": "Digital Block Decode #5",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_digital_block_decode_5.png",
+  "file": "Glitch & Digital/Digital Block Decode #5.mp4"
+ },
+ {
+  "id": "lm_cyber_block_dissolve_5",
+  "name": "Cyber Block Dissolve #5",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_cyber_block_dissolve_5.png",
+  "file": "Glitch & Digital/Cyber Block Dissolve #5.mp4"
+ },
+ {
+  "id": "lm_data_rain_down_6",
+  "name": "Data Rain Down #6",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_data_rain_down_6.png",
+  "file": "Glitch & Digital/Data Rain Down #6.mp4"
+ },
+ {
+  "id": "lm_scanline_tear_6",
+  "name": "Scanline Tear #6",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_scanline_tear_6.png",
+  "file": "Glitch & Digital/Scanline Tear #6.mp4"
+ },
+ {
+  "id": "lm_digital_block_decode_6",
+  "name": "Digital Block Decode #6",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_digital_block_decode_6.png",
+  "file": "Glitch & Digital/Digital Block Decode #6.mp4"
+ },
+ {
+  "id": "lm_cyber_block_dissolve_6",
+  "name": "Cyber Block Dissolve #6",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_cyber_block_dissolve_6.png",
+  "file": "Glitch & Digital/Cyber Block Dissolve #6.mp4"
+ },
+ {
+  "id": "lm_data_rain_down_7",
+  "name": "Data Rain Down #7",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_data_rain_down_7.png",
+  "file": "Glitch & Digital/Data Rain Down #7.mp4"
+ },
+ {
+  "id": "lm_scanline_tear_7",
+  "name": "Scanline Tear #7",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_scanline_tear_7.png",
+  "file": "Glitch & Digital/Scanline Tear #7.mp4"
+ },
+ {
+  "id": "lm_digital_block_decode_7",
+  "name": "Digital Block Decode #7",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_digital_block_decode_7.png",
+  "file": "Glitch & Digital/Digital Block Decode #7.mp4"
+ },
+ {
+  "id": "lm_cyber_block_dissolve_7",
+  "name": "Cyber Block Dissolve #7",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_cyber_block_dissolve_7.png",
+  "file": "Glitch & Digital/Cyber Block Dissolve #7.mp4"
+ },
+ {
+  "id": "lm_data_rain_down_8",
+  "name": "Data Rain Down #8",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_data_rain_down_8.png",
+  "file": "Glitch & Digital/Data Rain Down #8.mp4"
+ },
+ {
+  "id": "lm_scanline_tear_8",
+  "name": "Scanline Tear #8",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_scanline_tear_8.png",
+  "file": "Glitch & Digital/Scanline Tear #8.mp4"
+ },
+ {
+  "id": "lm_digital_block_decode_8",
+  "name": "Digital Block Decode #8",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_digital_block_decode_8.png",
+  "file": "Glitch & Digital/Digital Block Decode #8.mp4"
+ },
+ {
+  "id": "lm_cyber_block_dissolve_8",
+  "name": "Cyber Block Dissolve #8",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_cyber_block_dissolve_8.png",
+  "file": "Glitch & Digital/Cyber Block Dissolve #8.mp4"
+ },
+ {
+  "id": "lm_data_rain_down_9",
+  "name": "Data Rain Down #9",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_data_rain_down_9.png",
+  "file": "Glitch & Digital/Data Rain Down #9.mp4"
+ },
+ {
+  "id": "lm_scanline_tear_9",
+  "name": "Scanline Tear #9",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_scanline_tear_9.png",
+  "file": "Glitch & Digital/Scanline Tear #9.mp4"
+ },
+ {
+  "id": "lm_digital_block_decode_9",
+  "name": "Digital Block Decode #9",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_digital_block_decode_9.png",
+  "file": "Glitch & Digital/Digital Block Decode #9.mp4"
+ },
+ {
+  "id": "lm_cyber_block_dissolve_9",
+  "name": "Cyber Block Dissolve #9",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_cyber_block_dissolve_9.png",
+  "file": "Glitch & Digital/Cyber Block Dissolve #9.mp4"
+ },
+ {
+  "id": "lm_data_rain_down_10",
+  "name": "Data Rain Down #10",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_data_rain_down_10.png",
+  "file": "Glitch & Digital/Data Rain Down #10.mp4"
+ },
+ {
+  "id": "lm_scanline_tear_10",
+  "name": "Scanline Tear #10",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_scanline_tear_10.png",
+  "file": "Glitch & Digital/Scanline Tear #10.mp4"
+ },
+ {
+  "id": "lm_digital_block_decode_10",
+  "name": "Digital Block Decode #10",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_digital_block_decode_10.png",
+  "file": "Glitch & Digital/Digital Block Decode #10.mp4"
+ },
+ {
+  "id": "lm_cyber_block_dissolve_10",
+  "name": "Cyber Block Dissolve #10",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_cyber_block_dissolve_10.png",
+  "file": "Glitch & Digital/Cyber Block Dissolve #10.mp4"
+ },
+ {
+  "id": "lm_data_rain_down_11",
+  "name": "Data Rain Down #11",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_data_rain_down_11.png",
+  "file": "Glitch & Digital/Data Rain Down #11.mp4"
+ },
+ {
+  "id": "lm_scanline_tear_11",
+  "name": "Scanline Tear #11",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_scanline_tear_11.png",
+  "file": "Glitch & Digital/Scanline Tear #11.mp4"
+ },
+ {
+  "id": "lm_digital_block_decode_11",
+  "name": "Digital Block Decode #11",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_digital_block_decode_11.png",
+  "file": "Glitch & Digital/Digital Block Decode #11.mp4"
+ },
+ {
+  "id": "lm_cyber_block_dissolve_11",
+  "name": "Cyber Block Dissolve #11",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_cyber_block_dissolve_11.png",
+  "file": "Glitch & Digital/Cyber Block Dissolve #11.mp4"
+ },
+ {
+  "id": "lm_data_rain_down_12",
+  "name": "Data Rain Down #12",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_data_rain_down_12.png",
+  "file": "Glitch & Digital/Data Rain Down #12.mp4"
+ },
+ {
+  "id": "lm_scanline_tear_12",
+  "name": "Scanline Tear #12",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_scanline_tear_12.png",
+  "file": "Glitch & Digital/Scanline Tear #12.mp4"
+ },
+ {
+  "id": "lm_digital_block_decode_12",
+  "name": "Digital Block Decode #12",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_digital_block_decode_12.png",
+  "file": "Glitch & Digital/Digital Block Decode #12.mp4"
+ },
+ {
+  "id": "lm_cyber_block_dissolve_12",
+  "name": "Cyber Block Dissolve #12",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_cyber_block_dissolve_12.png",
+  "file": "Glitch & Digital/Cyber Block Dissolve #12.mp4"
+ },
+ {
+  "id": "lm_data_rain_down_13",
+  "name": "Data Rain Down #13",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_data_rain_down_13.png",
+  "file": "Glitch & Digital/Data Rain Down #13.mp4"
+ },
+ {
+  "id": "lm_scanline_tear_13",
+  "name": "Scanline Tear #13",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_scanline_tear_13.png",
+  "file": "Glitch & Digital/Scanline Tear #13.mp4"
+ },
+ {
+  "id": "lm_digital_block_decode_13",
+  "name": "Digital Block Decode #13",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_digital_block_decode_13.png",
+  "file": "Glitch & Digital/Digital Block Decode #13.mp4"
+ },
+ {
+  "id": "lm_cyber_block_dissolve_13",
+  "name": "Cyber Block Dissolve #13",
+  "cat": "Glitch & Digital",
+  "kind": "luma",
+  "arg": "lm_cyber_block_dissolve_13.png",
+  "file": "Glitch & Digital/Cyber Block Dissolve #13.mp4"
+ },
+ {
+  "id": "lm_cloud_ink_bleed_1",
+  "name": "Cloud Ink Bleed #1",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_cloud_ink_bleed_1.png",
+  "file": "Organic & Fractals/Cloud Ink Bleed #1.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_r_1",
+  "name": "Watercolor Sweep R #1",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_r_1.png",
+  "file": "Organic & Fractals/Watercolor Sweep R #1.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_l_1",
+  "name": "Watercolor Sweep L #1",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_l_1.png",
+  "file": "Organic & Fractals/Watercolor Sweep L #1.mp4"
+ },
+ {
+  "id": "lm_fractal_center_bloom_1",
+  "name": "Fractal Center Bloom #1",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_fractal_center_bloom_1.png",
+  "file": "Organic & Fractals/Fractal Center Bloom #1.mp4"
+ },
+ {
+  "id": "lm_cloud_ink_bleed_2",
+  "name": "Cloud Ink Bleed #2",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_cloud_ink_bleed_2.png",
+  "file": "Organic & Fractals/Cloud Ink Bleed #2.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_r_2",
+  "name": "Watercolor Sweep R #2",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_r_2.png",
+  "file": "Organic & Fractals/Watercolor Sweep R #2.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_l_2",
+  "name": "Watercolor Sweep L #2",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_l_2.png",
+  "file": "Organic & Fractals/Watercolor Sweep L #2.mp4"
+ },
+ {
+  "id": "lm_fractal_center_bloom_2",
+  "name": "Fractal Center Bloom #2",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_fractal_center_bloom_2.png",
+  "file": "Organic & Fractals/Fractal Center Bloom #2.mp4"
+ },
+ {
+  "id": "lm_cloud_ink_bleed_3",
+  "name": "Cloud Ink Bleed #3",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_cloud_ink_bleed_3.png",
+  "file": "Organic & Fractals/Cloud Ink Bleed #3.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_r_3",
+  "name": "Watercolor Sweep R #3",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_r_3.png",
+  "file": "Organic & Fractals/Watercolor Sweep R #3.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_l_3",
+  "name": "Watercolor Sweep L #3",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_l_3.png",
+  "file": "Organic & Fractals/Watercolor Sweep L #3.mp4"
+ },
+ {
+  "id": "lm_fractal_center_bloom_3",
+  "name": "Fractal Center Bloom #3",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_fractal_center_bloom_3.png",
+  "file": "Organic & Fractals/Fractal Center Bloom #3.mp4"
+ },
+ {
+  "id": "lm_cloud_ink_bleed_4",
+  "name": "Cloud Ink Bleed #4",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_cloud_ink_bleed_4.png",
+  "file": "Organic & Fractals/Cloud Ink Bleed #4.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_r_4",
+  "name": "Watercolor Sweep R #4",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_r_4.png",
+  "file": "Organic & Fractals/Watercolor Sweep R #4.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_l_4",
+  "name": "Watercolor Sweep L #4",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_l_4.png",
+  "file": "Organic & Fractals/Watercolor Sweep L #4.mp4"
+ },
+ {
+  "id": "lm_fractal_center_bloom_4",
+  "name": "Fractal Center Bloom #4",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_fractal_center_bloom_4.png",
+  "file": "Organic & Fractals/Fractal Center Bloom #4.mp4"
+ },
+ {
+  "id": "lm_cloud_ink_bleed_5",
+  "name": "Cloud Ink Bleed #5",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_cloud_ink_bleed_5.png",
+  "file": "Organic & Fractals/Cloud Ink Bleed #5.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_r_5",
+  "name": "Watercolor Sweep R #5",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_r_5.png",
+  "file": "Organic & Fractals/Watercolor Sweep R #5.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_l_5",
+  "name": "Watercolor Sweep L #5",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_l_5.png",
+  "file": "Organic & Fractals/Watercolor Sweep L #5.mp4"
+ },
+ {
+  "id": "lm_fractal_center_bloom_5",
+  "name": "Fractal Center Bloom #5",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_fractal_center_bloom_5.png",
+  "file": "Organic & Fractals/Fractal Center Bloom #5.mp4"
+ },
+ {
+  "id": "lm_cloud_ink_bleed_6",
+  "name": "Cloud Ink Bleed #6",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_cloud_ink_bleed_6.png",
+  "file": "Organic & Fractals/Cloud Ink Bleed #6.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_r_6",
+  "name": "Watercolor Sweep R #6",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_r_6.png",
+  "file": "Organic & Fractals/Watercolor Sweep R #6.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_l_6",
+  "name": "Watercolor Sweep L #6",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_l_6.png",
+  "file": "Organic & Fractals/Watercolor Sweep L #6.mp4"
+ },
+ {
+  "id": "lm_fractal_center_bloom_6",
+  "name": "Fractal Center Bloom #6",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_fractal_center_bloom_6.png",
+  "file": "Organic & Fractals/Fractal Center Bloom #6.mp4"
+ },
+ {
+  "id": "lm_cloud_ink_bleed_7",
+  "name": "Cloud Ink Bleed #7",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_cloud_ink_bleed_7.png",
+  "file": "Organic & Fractals/Cloud Ink Bleed #7.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_r_7",
+  "name": "Watercolor Sweep R #7",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_r_7.png",
+  "file": "Organic & Fractals/Watercolor Sweep R #7.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_l_7",
+  "name": "Watercolor Sweep L #7",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_l_7.png",
+  "file": "Organic & Fractals/Watercolor Sweep L #7.mp4"
+ },
+ {
+  "id": "lm_fractal_center_bloom_7",
+  "name": "Fractal Center Bloom #7",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_fractal_center_bloom_7.png",
+  "file": "Organic & Fractals/Fractal Center Bloom #7.mp4"
+ },
+ {
+  "id": "lm_cloud_ink_bleed_8",
+  "name": "Cloud Ink Bleed #8",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_cloud_ink_bleed_8.png",
+  "file": "Organic & Fractals/Cloud Ink Bleed #8.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_r_8",
+  "name": "Watercolor Sweep R #8",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_r_8.png",
+  "file": "Organic & Fractals/Watercolor Sweep R #8.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_l_8",
+  "name": "Watercolor Sweep L #8",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_l_8.png",
+  "file": "Organic & Fractals/Watercolor Sweep L #8.mp4"
+ },
+ {
+  "id": "lm_fractal_center_bloom_8",
+  "name": "Fractal Center Bloom #8",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_fractal_center_bloom_8.png",
+  "file": "Organic & Fractals/Fractal Center Bloom #8.mp4"
+ },
+ {
+  "id": "lm_cloud_ink_bleed_9",
+  "name": "Cloud Ink Bleed #9",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_cloud_ink_bleed_9.png",
+  "file": "Organic & Fractals/Cloud Ink Bleed #9.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_r_9",
+  "name": "Watercolor Sweep R #9",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_r_9.png",
+  "file": "Organic & Fractals/Watercolor Sweep R #9.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_l_9",
+  "name": "Watercolor Sweep L #9",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_l_9.png",
+  "file": "Organic & Fractals/Watercolor Sweep L #9.mp4"
+ },
+ {
+  "id": "lm_fractal_center_bloom_9",
+  "name": "Fractal Center Bloom #9",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_fractal_center_bloom_9.png",
+  "file": "Organic & Fractals/Fractal Center Bloom #9.mp4"
+ },
+ {
+  "id": "lm_cloud_ink_bleed_10",
+  "name": "Cloud Ink Bleed #10",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_cloud_ink_bleed_10.png",
+  "file": "Organic & Fractals/Cloud Ink Bleed #10.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_r_10",
+  "name": "Watercolor Sweep R #10",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_r_10.png",
+  "file": "Organic & Fractals/Watercolor Sweep R #10.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_l_10",
+  "name": "Watercolor Sweep L #10",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_l_10.png",
+  "file": "Organic & Fractals/Watercolor Sweep L #10.mp4"
+ },
+ {
+  "id": "lm_fractal_center_bloom_10",
+  "name": "Fractal Center Bloom #10",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_fractal_center_bloom_10.png",
+  "file": "Organic & Fractals/Fractal Center Bloom #10.mp4"
+ },
+ {
+  "id": "lm_cloud_ink_bleed_11",
+  "name": "Cloud Ink Bleed #11",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_cloud_ink_bleed_11.png",
+  "file": "Organic & Fractals/Cloud Ink Bleed #11.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_r_11",
+  "name": "Watercolor Sweep R #11",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_r_11.png",
+  "file": "Organic & Fractals/Watercolor Sweep R #11.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_l_11",
+  "name": "Watercolor Sweep L #11",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_l_11.png",
+  "file": "Organic & Fractals/Watercolor Sweep L #11.mp4"
+ },
+ {
+  "id": "lm_fractal_center_bloom_11",
+  "name": "Fractal Center Bloom #11",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_fractal_center_bloom_11.png",
+  "file": "Organic & Fractals/Fractal Center Bloom #11.mp4"
+ },
+ {
+  "id": "lm_cloud_ink_bleed_12",
+  "name": "Cloud Ink Bleed #12",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_cloud_ink_bleed_12.png",
+  "file": "Organic & Fractals/Cloud Ink Bleed #12.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_r_12",
+  "name": "Watercolor Sweep R #12",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_r_12.png",
+  "file": "Organic & Fractals/Watercolor Sweep R #12.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_l_12",
+  "name": "Watercolor Sweep L #12",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_l_12.png",
+  "file": "Organic & Fractals/Watercolor Sweep L #12.mp4"
+ },
+ {
+  "id": "lm_fractal_center_bloom_12",
+  "name": "Fractal Center Bloom #12",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_fractal_center_bloom_12.png",
+  "file": "Organic & Fractals/Fractal Center Bloom #12.mp4"
+ },
+ {
+  "id": "lm_cloud_ink_bleed_13",
+  "name": "Cloud Ink Bleed #13",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_cloud_ink_bleed_13.png",
+  "file": "Organic & Fractals/Cloud Ink Bleed #13.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_r_13",
+  "name": "Watercolor Sweep R #13",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_r_13.png",
+  "file": "Organic & Fractals/Watercolor Sweep R #13.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_l_13",
+  "name": "Watercolor Sweep L #13",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_l_13.png",
+  "file": "Organic & Fractals/Watercolor Sweep L #13.mp4"
+ },
+ {
+  "id": "lm_fractal_center_bloom_13",
+  "name": "Fractal Center Bloom #13",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_fractal_center_bloom_13.png",
+  "file": "Organic & Fractals/Fractal Center Bloom #13.mp4"
+ },
+ {
+  "id": "lm_cloud_ink_bleed_14",
+  "name": "Cloud Ink Bleed #14",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_cloud_ink_bleed_14.png",
+  "file": "Organic & Fractals/Cloud Ink Bleed #14.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_r_14",
+  "name": "Watercolor Sweep R #14",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_r_14.png",
+  "file": "Organic & Fractals/Watercolor Sweep R #14.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_l_14",
+  "name": "Watercolor Sweep L #14",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_l_14.png",
+  "file": "Organic & Fractals/Watercolor Sweep L #14.mp4"
+ },
+ {
+  "id": "lm_fractal_center_bloom_14",
+  "name": "Fractal Center Bloom #14",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_fractal_center_bloom_14.png",
+  "file": "Organic & Fractals/Fractal Center Bloom #14.mp4"
+ },
+ {
+  "id": "lm_cloud_ink_bleed_15",
+  "name": "Cloud Ink Bleed #15",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_cloud_ink_bleed_15.png",
+  "file": "Organic & Fractals/Cloud Ink Bleed #15.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_r_15",
+  "name": "Watercolor Sweep R #15",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_r_15.png",
+  "file": "Organic & Fractals/Watercolor Sweep R #15.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_l_15",
+  "name": "Watercolor Sweep L #15",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_l_15.png",
+  "file": "Organic & Fractals/Watercolor Sweep L #15.mp4"
+ },
+ {
+  "id": "lm_fractal_center_bloom_15",
+  "name": "Fractal Center Bloom #15",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_fractal_center_bloom_15.png",
+  "file": "Organic & Fractals/Fractal Center Bloom #15.mp4"
+ },
+ {
+  "id": "lm_cloud_ink_bleed_16",
+  "name": "Cloud Ink Bleed #16",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_cloud_ink_bleed_16.png",
+  "file": "Organic & Fractals/Cloud Ink Bleed #16.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_r_16",
+  "name": "Watercolor Sweep R #16",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_r_16.png",
+  "file": "Organic & Fractals/Watercolor Sweep R #16.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_l_16",
+  "name": "Watercolor Sweep L #16",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_l_16.png",
+  "file": "Organic & Fractals/Watercolor Sweep L #16.mp4"
+ },
+ {
+  "id": "lm_fractal_center_bloom_16",
+  "name": "Fractal Center Bloom #16",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_fractal_center_bloom_16.png",
+  "file": "Organic & Fractals/Fractal Center Bloom #16.mp4"
+ },
+ {
+  "id": "lm_cloud_ink_bleed_17",
+  "name": "Cloud Ink Bleed #17",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_cloud_ink_bleed_17.png",
+  "file": "Organic & Fractals/Cloud Ink Bleed #17.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_r_17",
+  "name": "Watercolor Sweep R #17",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_r_17.png",
+  "file": "Organic & Fractals/Watercolor Sweep R #17.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_l_17",
+  "name": "Watercolor Sweep L #17",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_l_17.png",
+  "file": "Organic & Fractals/Watercolor Sweep L #17.mp4"
+ },
+ {
+  "id": "lm_fractal_center_bloom_17",
+  "name": "Fractal Center Bloom #17",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_fractal_center_bloom_17.png",
+  "file": "Organic & Fractals/Fractal Center Bloom #17.mp4"
+ },
+ {
+  "id": "lm_cloud_ink_bleed_18",
+  "name": "Cloud Ink Bleed #18",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_cloud_ink_bleed_18.png",
+  "file": "Organic & Fractals/Cloud Ink Bleed #18.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_r_18",
+  "name": "Watercolor Sweep R #18",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_r_18.png",
+  "file": "Organic & Fractals/Watercolor Sweep R #18.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_l_18",
+  "name": "Watercolor Sweep L #18",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_l_18.png",
+  "file": "Organic & Fractals/Watercolor Sweep L #18.mp4"
+ },
+ {
+  "id": "lm_fractal_center_bloom_18",
+  "name": "Fractal Center Bloom #18",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_fractal_center_bloom_18.png",
+  "file": "Organic & Fractals/Fractal Center Bloom #18.mp4"
+ },
+ {
+  "id": "lm_cloud_ink_bleed_19",
+  "name": "Cloud Ink Bleed #19",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_cloud_ink_bleed_19.png",
+  "file": "Organic & Fractals/Cloud Ink Bleed #19.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_r_19",
+  "name": "Watercolor Sweep R #19",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_r_19.png",
+  "file": "Organic & Fractals/Watercolor Sweep R #19.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_l_19",
+  "name": "Watercolor Sweep L #19",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_l_19.png",
+  "file": "Organic & Fractals/Watercolor Sweep L #19.mp4"
+ },
+ {
+  "id": "lm_fractal_center_bloom_19",
+  "name": "Fractal Center Bloom #19",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_fractal_center_bloom_19.png",
+  "file": "Organic & Fractals/Fractal Center Bloom #19.mp4"
+ },
+ {
+  "id": "lm_cloud_ink_bleed_20",
+  "name": "Cloud Ink Bleed #20",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_cloud_ink_bleed_20.png",
+  "file": "Organic & Fractals/Cloud Ink Bleed #20.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_r_20",
+  "name": "Watercolor Sweep R #20",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_r_20.png",
+  "file": "Organic & Fractals/Watercolor Sweep R #20.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_l_20",
+  "name": "Watercolor Sweep L #20",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_l_20.png",
+  "file": "Organic & Fractals/Watercolor Sweep L #20.mp4"
+ },
+ {
+  "id": "lm_fractal_center_bloom_20",
+  "name": "Fractal Center Bloom #20",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_fractal_center_bloom_20.png",
+  "file": "Organic & Fractals/Fractal Center Bloom #20.mp4"
+ },
+ {
+  "id": "lm_cloud_ink_bleed_21",
+  "name": "Cloud Ink Bleed #21",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_cloud_ink_bleed_21.png",
+  "file": "Organic & Fractals/Cloud Ink Bleed #21.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_r_21",
+  "name": "Watercolor Sweep R #21",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_r_21.png",
+  "file": "Organic & Fractals/Watercolor Sweep R #21.mp4"
+ },
+ {
+  "id": "lm_watercolor_sweep_l_21",
+  "name": "Watercolor Sweep L #21",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_watercolor_sweep_l_21.png",
+  "file": "Organic & Fractals/Watercolor Sweep L #21.mp4"
+ },
+ {
+  "id": "lm_fractal_center_bloom_21",
+  "name": "Fractal Center Bloom #21",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_fractal_center_bloom_21.png",
+  "file": "Organic & Fractals/Fractal Center Bloom #21.mp4"
+ },
+ {
+  "id": "lm_large_crystals_shatter_1",
+  "name": "Large Crystals Shatter #1",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_large_crystals_shatter_1.png",
+  "file": "Organic & Fractals/Large Crystals Shatter #1.mp4"
+ },
+ {
+  "id": "lm_large_crystals_web_cracks_1",
+  "name": "Large Crystals Web Cracks #1",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_large_crystals_web_cracks_1.png",
+  "file": "Organic & Fractals/Large Crystals Web Cracks #1.mp4"
+ },
+ {
+  "id": "lm_large_crystals_drift_r_1",
+  "name": "Large Crystals Drift R #1",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_large_crystals_drift_r_1.png",
+  "file": "Organic & Fractals/Large Crystals Drift R #1.mp4"
+ },
+ {
+  "id": "lm_large_crystals_shatter_2",
+  "name": "Large Crystals Shatter #2",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_large_crystals_shatter_2.png",
+  "file": "Organic & Fractals/Large Crystals Shatter #2.mp4"
+ },
+ {
+  "id": "lm_large_crystals_web_cracks_2",
+  "name": "Large Crystals Web Cracks #2",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_large_crystals_web_cracks_2.png",
+  "file": "Organic & Fractals/Large Crystals Web Cracks #2.mp4"
+ },
+ {
+  "id": "lm_large_crystals_drift_r_2",
+  "name": "Large Crystals Drift R #2",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_large_crystals_drift_r_2.png",
+  "file": "Organic & Fractals/Large Crystals Drift R #2.mp4"
+ },
+ {
+  "id": "lm_large_crystals_shatter_3",
+  "name": "Large Crystals Shatter #3",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_large_crystals_shatter_3.png",
+  "file": "Organic & Fractals/Large Crystals Shatter #3.mp4"
+ },
+ {
+  "id": "lm_large_crystals_web_cracks_3",
+  "name": "Large Crystals Web Cracks #3",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_large_crystals_web_cracks_3.png",
+  "file": "Organic & Fractals/Large Crystals Web Cracks #3.mp4"
+ },
+ {
+  "id": "lm_large_crystals_drift_r_3",
+  "name": "Large Crystals Drift R #3",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_large_crystals_drift_r_3.png",
+  "file": "Organic & Fractals/Large Crystals Drift R #3.mp4"
+ },
+ {
+  "id": "lm_large_crystals_shatter_4",
+  "name": "Large Crystals Shatter #4",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_large_crystals_shatter_4.png",
+  "file": "Organic & Fractals/Large Crystals Shatter #4.mp4"
+ },
+ {
+  "id": "lm_large_crystals_web_cracks_4",
+  "name": "Large Crystals Web Cracks #4",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_large_crystals_web_cracks_4.png",
+  "file": "Organic & Fractals/Large Crystals Web Cracks #4.mp4"
+ },
+ {
+  "id": "lm_large_crystals_drift_r_4",
+  "name": "Large Crystals Drift R #4",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_large_crystals_drift_r_4.png",
+  "file": "Organic & Fractals/Large Crystals Drift R #4.mp4"
+ },
+ {
+  "id": "lm_glass_shards_shatter_1",
+  "name": "Glass Shards Shatter #1",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_glass_shards_shatter_1.png",
+  "file": "Organic & Fractals/Glass Shards Shatter #1.mp4"
+ },
+ {
+  "id": "lm_glass_shards_web_cracks_1",
+  "name": "Glass Shards Web Cracks #1",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_glass_shards_web_cracks_1.png",
+  "file": "Organic & Fractals/Glass Shards Web Cracks #1.mp4"
+ },
+ {
+  "id": "lm_glass_shards_drift_r_1",
+  "name": "Glass Shards Drift R #1",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_glass_shards_drift_r_1.png",
+  "file": "Organic & Fractals/Glass Shards Drift R #1.mp4"
+ },
+ {
+  "id": "lm_glass_shards_shatter_2",
+  "name": "Glass Shards Shatter #2",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_glass_shards_shatter_2.png",
+  "file": "Organic & Fractals/Glass Shards Shatter #2.mp4"
+ },
+ {
+  "id": "lm_glass_shards_web_cracks_2",
+  "name": "Glass Shards Web Cracks #2",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_glass_shards_web_cracks_2.png",
+  "file": "Organic & Fractals/Glass Shards Web Cracks #2.mp4"
+ },
+ {
+  "id": "lm_glass_shards_drift_r_2",
+  "name": "Glass Shards Drift R #2",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_glass_shards_drift_r_2.png",
+  "file": "Organic & Fractals/Glass Shards Drift R #2.mp4"
+ },
+ {
+  "id": "lm_glass_shards_shatter_3",
+  "name": "Glass Shards Shatter #3",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_glass_shards_shatter_3.png",
+  "file": "Organic & Fractals/Glass Shards Shatter #3.mp4"
+ },
+ {
+  "id": "lm_glass_shards_web_cracks_3",
+  "name": "Glass Shards Web Cracks #3",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_glass_shards_web_cracks_3.png",
+  "file": "Organic & Fractals/Glass Shards Web Cracks #3.mp4"
+ },
+ {
+  "id": "lm_glass_shards_drift_r_3",
+  "name": "Glass Shards Drift R #3",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_glass_shards_drift_r_3.png",
+  "file": "Organic & Fractals/Glass Shards Drift R #3.mp4"
+ },
+ {
+  "id": "lm_glass_shards_shatter_4",
+  "name": "Glass Shards Shatter #4",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_glass_shards_shatter_4.png",
+  "file": "Organic & Fractals/Glass Shards Shatter #4.mp4"
+ },
+ {
+  "id": "lm_glass_shards_web_cracks_4",
+  "name": "Glass Shards Web Cracks #4",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_glass_shards_web_cracks_4.png",
+  "file": "Organic & Fractals/Glass Shards Web Cracks #4.mp4"
+ },
+ {
+  "id": "lm_glass_shards_drift_r_4",
+  "name": "Glass Shards Drift R #4",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_glass_shards_drift_r_4.png",
+  "file": "Organic & Fractals/Glass Shards Drift R #4.mp4"
+ },
+ {
+  "id": "lm_mosaic_cells_shatter_1",
+  "name": "Mosaic Cells Shatter #1",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_mosaic_cells_shatter_1.png",
+  "file": "Organic & Fractals/Mosaic Cells Shatter #1.mp4"
+ },
+ {
+  "id": "lm_mosaic_cells_web_cracks_1",
+  "name": "Mosaic Cells Web Cracks #1",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_mosaic_cells_web_cracks_1.png",
+  "file": "Organic & Fractals/Mosaic Cells Web Cracks #1.mp4"
+ },
+ {
+  "id": "lm_mosaic_cells_drift_r_1",
+  "name": "Mosaic Cells Drift R #1",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_mosaic_cells_drift_r_1.png",
+  "file": "Organic & Fractals/Mosaic Cells Drift R #1.mp4"
+ },
+ {
+  "id": "lm_mosaic_cells_shatter_2",
+  "name": "Mosaic Cells Shatter #2",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_mosaic_cells_shatter_2.png",
+  "file": "Organic & Fractals/Mosaic Cells Shatter #2.mp4"
+ },
+ {
+  "id": "lm_mosaic_cells_web_cracks_2",
+  "name": "Mosaic Cells Web Cracks #2",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_mosaic_cells_web_cracks_2.png",
+  "file": "Organic & Fractals/Mosaic Cells Web Cracks #2.mp4"
+ },
+ {
+  "id": "lm_mosaic_cells_drift_r_2",
+  "name": "Mosaic Cells Drift R #2",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_mosaic_cells_drift_r_2.png",
+  "file": "Organic & Fractals/Mosaic Cells Drift R #2.mp4"
+ },
+ {
+  "id": "lm_mosaic_cells_shatter_3",
+  "name": "Mosaic Cells Shatter #3",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_mosaic_cells_shatter_3.png",
+  "file": "Organic & Fractals/Mosaic Cells Shatter #3.mp4"
+ },
+ {
+  "id": "lm_mosaic_cells_web_cracks_3",
+  "name": "Mosaic Cells Web Cracks #3",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_mosaic_cells_web_cracks_3.png",
+  "file": "Organic & Fractals/Mosaic Cells Web Cracks #3.mp4"
+ },
+ {
+  "id": "lm_mosaic_cells_drift_r_3",
+  "name": "Mosaic Cells Drift R #3",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_mosaic_cells_drift_r_3.png",
+  "file": "Organic & Fractals/Mosaic Cells Drift R #3.mp4"
+ },
+ {
+  "id": "lm_mosaic_cells_shatter_4",
+  "name": "Mosaic Cells Shatter #4",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_mosaic_cells_shatter_4.png",
+  "file": "Organic & Fractals/Mosaic Cells Shatter #4.mp4"
+ },
+ {
+  "id": "lm_mosaic_cells_web_cracks_4",
+  "name": "Mosaic Cells Web Cracks #4",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_mosaic_cells_web_cracks_4.png",
+  "file": "Organic & Fractals/Mosaic Cells Web Cracks #4.mp4"
+ },
+ {
+  "id": "lm_mosaic_cells_drift_r_4",
+  "name": "Mosaic Cells Drift R #4",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_mosaic_cells_drift_r_4.png",
+  "file": "Organic & Fractals/Mosaic Cells Drift R #4.mp4"
+ },
+ {
+  "id": "lm_micro_crystals_shatter_1",
+  "name": "Micro Crystals Shatter #1",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_micro_crystals_shatter_1.png",
+  "file": "Organic & Fractals/Micro Crystals Shatter #1.mp4"
+ },
+ {
+  "id": "lm_micro_crystals_web_cracks_1",
+  "name": "Micro Crystals Web Cracks #1",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_micro_crystals_web_cracks_1.png",
+  "file": "Organic & Fractals/Micro Crystals Web Cracks #1.mp4"
+ },
+ {
+  "id": "lm_micro_crystals_drift_r_1",
+  "name": "Micro Crystals Drift R #1",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_micro_crystals_drift_r_1.png",
+  "file": "Organic & Fractals/Micro Crystals Drift R #1.mp4"
+ },
+ {
+  "id": "lm_micro_crystals_shatter_2",
+  "name": "Micro Crystals Shatter #2",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_micro_crystals_shatter_2.png",
+  "file": "Organic & Fractals/Micro Crystals Shatter #2.mp4"
+ },
+ {
+  "id": "lm_micro_crystals_web_cracks_2",
+  "name": "Micro Crystals Web Cracks #2",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_micro_crystals_web_cracks_2.png",
+  "file": "Organic & Fractals/Micro Crystals Web Cracks #2.mp4"
+ },
+ {
+  "id": "lm_micro_crystals_drift_r_2",
+  "name": "Micro Crystals Drift R #2",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_micro_crystals_drift_r_2.png",
+  "file": "Organic & Fractals/Micro Crystals Drift R #2.mp4"
+ },
+ {
+  "id": "lm_micro_crystals_shatter_3",
+  "name": "Micro Crystals Shatter #3",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_micro_crystals_shatter_3.png",
+  "file": "Organic & Fractals/Micro Crystals Shatter #3.mp4"
+ },
+ {
+  "id": "lm_micro_crystals_web_cracks_3",
+  "name": "Micro Crystals Web Cracks #3",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_micro_crystals_web_cracks_3.png",
+  "file": "Organic & Fractals/Micro Crystals Web Cracks #3.mp4"
+ },
+ {
+  "id": "lm_micro_crystals_drift_r_3",
+  "name": "Micro Crystals Drift R #3",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_micro_crystals_drift_r_3.png",
+  "file": "Organic & Fractals/Micro Crystals Drift R #3.mp4"
+ },
+ {
+  "id": "lm_micro_crystals_shatter_4",
+  "name": "Micro Crystals Shatter #4",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_micro_crystals_shatter_4.png",
+  "file": "Organic & Fractals/Micro Crystals Shatter #4.mp4"
+ },
+ {
+  "id": "lm_micro_crystals_web_cracks_4",
+  "name": "Micro Crystals Web Cracks #4",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_micro_crystals_web_cracks_4.png",
+  "file": "Organic & Fractals/Micro Crystals Web Cracks #4.mp4"
+ },
+ {
+  "id": "lm_micro_crystals_drift_r_4",
+  "name": "Micro Crystals Drift R #4",
+  "cat": "Organic & Fractals",
+  "kind": "luma",
+  "arg": "lm_micro_crystals_drift_r_4.png",
+  "file": "Organic & Fractals/Micro Crystals Drift R #4.mp4"
+ },
+ {
+  "id": "lm_horizon_fog_dissolve",
+  "name": "Horizon Fog Dissolve",
+  "cat": "Basic & Fades",
+  "kind": "luma",
+  "arg": "lm_horizon_fog_dissolve.png",
+  "file": "Basic & Fades/Horizon Fog Dissolve.mp4"
+ },
+ {
+  "id": "lm_dreamy_cloud_fade",
+  "name": "Dreamy Cloud Fade",
+  "cat": "Basic & Fades",
+  "kind": "luma",
+  "arg": "lm_dreamy_cloud_fade.png",
+  "file": "Basic & Fades/Dreamy Cloud Fade.mp4"
+ },
+ {
+  "id": "lm_velvet_curtains_fade",
+  "name": "Velvet Curtains Fade",
+  "cat": "Basic & Fades",
+  "kind": "luma",
+  "arg": "lm_velvet_curtains_fade.png",
+  "file": "Basic & Fades/Velvet Curtains Fade.mp4"
+ }
+]

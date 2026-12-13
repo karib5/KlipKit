@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.exe
+*.spec
+build/
+dist/
+filmora-notes.md
+.DS_Store
+Thumbs.db
+*.vep
+Packs/
+transitions/Extra Packs/

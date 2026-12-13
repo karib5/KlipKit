@@ -1,0 +1,6 @@
+# Optional (recommended for native desktop app window on Windows):
+pywebview>=5.0
+
+# Note: KlipKit uses an external FFmpeg executable (not bundled in the repo).
+# Install FFmpeg via your package manager (`winget install Gyan.FFmpeg` / `brew install ffmpeg`),
+# or launch KlipKit and click "File -> Get FFmpeg & Extra Packs..." -> "Download FFmpeg automatically".

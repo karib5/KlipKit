@@ -1,0 +1,18 @@
+THIRD-PARTY NOTICES
+===================
+
+KlipKit's own source code, built-in titles, synthesized SFX, overlays, icons,
+and bundled procedural transitions are released under the MIT License.
+
+1. Built-in Photo Asset (`sample.jpg`)
+   - "Woman Flower" by Candace McDaniel (StockSnap)
+   - License: CC0 Public Domain
+
+2. External Tool (Not Bundled)
+   - FFmpeg (https://ffmpeg.org) is invoked at runtime as an external CLI binary
+     supplied or downloaded separately by the user. It is not bundled inside
+     the KlipKit repository or packaged executable.
+
+3. Packaged Runtime Dependencies (Applicable to binary builds only)
+   - Python Standard Library & Runtime (PSF License Agreement)
+   - pywebview (BSD-3-Clause License, https://github.com/r0x0r/pywebview)
