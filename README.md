@@ -18,6 +18,15 @@
   <img alt="Offline: 100%" src="https://img.shields.io/badge/Offline-100%25%20Local-64748b.svg?style=flat-square">
 </p>
 
+<p align="center">
+  <a href="https://github.com/karib5/KlipKit/releases/latest">
+    <img alt="Download Windows EXE" src="https://img.shields.io/badge/Download%20for%20Windows-Video%20Editor.exe%20(No%20Python%20Needed)-10b981?style=for-the-badge&logo=windows">
+  </a>
+</p>
+
+> **Regular Windows users:** Download **`Video Editor.exe`** from the **[Latest Release](https://github.com/karib5/KlipKit/releases/latest)** and double-click to run — no Python setup needed.  
+> **Downloaded the Source ZIP?** Double-click **`Start KlipKit.bat`** (or run `python videotool.py`).
+
 ---
 
 ## See KlipKit in Action (Video Showcase)
