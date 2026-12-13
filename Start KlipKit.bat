@@ -4,6 +4,16 @@ if exist "Video Editor.exe" (
     start "" "%~dp0Video Editor.exe"
     exit /b 0
 )
+where pyw >nul 2>&1
+if %errorlevel%==0 (
+    start "" pyw -3 "%~dp0videotool.py"
+    exit /b 0
+)
+where pythonw >nul 2>&1
+if %errorlevel%==0 (
+    start "" pythonw "%~dp0videotool.py"
+    exit /b 0
+)
 where py >nul 2>&1
 if %errorlevel%==0 (
     start "" py -3 "%~dp0videotool.py"
