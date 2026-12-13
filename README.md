@@ -5,7 +5,7 @@
 <h1 align="center">KlipKit</h1>
 
 <p align="center">
-  <strong>Fast, lightweight, 100% offline open-source desktop video editor built for Windows.</strong><br>
+  <strong>Built for Humans &amp; AI Agents &mdash; visual timeline UI + scriptable JSON/Python render engine, 100% offline.</strong><br>
   <strong>No Watermark</strong> &bull; <strong>2K / 4K / 8K Ready</strong> &bull; <strong>Custom FPS (24&ndash;60 fps)</strong> &bull; <strong>Auto GPU Acceleration</strong> &bull; <strong>MIT Licensed</strong>
 </p>
 
@@ -145,6 +145,13 @@ transitions\Extra Packs\<Pack Name>\
 | **Music & Sound Effects** | [Freesound](https://freesound.org/) &bull; [Pixabay Audio](https://pixabay.com/music/) &bull; [Mixkit SFX](https://mixkit.co/free-sound-effects/) | `.mp3` / `.wav` / `.ogg` in `Packs\<Name>\Audio\` |
 | **3D LUTs (Color Grading)** | [FreshLUTs](https://freshluts.com/) &bull; [FixThePhoto Free LUTs](https://fixthephoto.com/free-luts) | `.cube` in `Packs\<Name>\Effects\` (or load per-clip) |
 | **Stickers, Icons & Overlays** | [OpenGameArt](https://opengameart.org/) &bull; [Pixabay PNGs](https://pixabay.com/) | Transparent `.png` / `.webp` in `Packs\<Name>\Elements\` |
+
+---
+
+## Built for Both Humans & AI Agents
+
+- **For Humans:** Drag-and-drop multi-track timeline, live split screen, 738 transitions, full Sound Control System, and 1-click GPU exports.
+- **For AI & Automation:** Projects are plain JSON (`.vep`) backed by a local HTTP &amp; Python render engine (`videotool.do_export()`). AI coding agents and scripts can assemble multi-track timelines, transitions, color grades, and overlays programmatically — the showcase `assets/demo.mp4` above was edited and exported this way.
 
 ---
 
